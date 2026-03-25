@@ -1,0 +1,4 @@
+2026-02-22 13:38:41,350 [INFO] main: === COUPANG SECOND PASS MODE ===
+2026-02-22 15:30:03,130 [INFO] main: Received SIGTERM — shutting down gracefully after current product...
+2026-02-22 15:30:03,131 [INFO] main: (Press Ctrl+C again to force quit)
+2026-02-22 15:30:42,927 [INFO] main: Combined CSV exported.

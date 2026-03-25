@@ -1,0 +1,66 @@
+2026-02-21 03:11:00,539 [INFO] coupang_search: Starting Coupang first-pass scraping for 250 keywords with 3 parallel browser(s)
+2026-02-21 03:11:03,827 [INFO] coupang_search: [W1] Visiting Coupang homepage...
+2026-02-21 03:11:06,893 [INFO] coupang_search: [W2] Visiting Coupang homepage...
+2026-02-21 03:11:09,547 [INFO] coupang_search: [W1] Homepage loaded. Processing 84 keywords.
+2026-02-21 03:11:09,547 [INFO] coupang_search: [W1] [1/84] Searching: '레드향' (Naver rank #1)
+2026-02-21 03:11:11,062 [INFO] coupang_search: [W3] Visiting Coupang homepage...
+2026-02-21 03:11:12,916 [WARNING] coupang_search: [W1]   Blocked on attempt 1 for '레드향'
+2026-02-21 03:11:12,916 [INFO] coupang_search: [W1]   Retrying in 5.0s...
+2026-02-21 03:11:12,933 [INFO] coupang_search: [W2] Homepage loaded. Processing 83 keywords.
+2026-02-21 03:11:12,933 [INFO] coupang_search: [W2] [1/83] Searching: '사과' (Naver rank #2)
+2026-02-21 03:11:15,455 [ERROR] coupang_search: [W3] Coupang homepage blocked.
+2026-02-21 03:11:15,627 [INFO] coupang_search: Worker 3 finished with 0 products
+2026-02-21 03:11:16,304 [WARNING] coupang_search: [W2]   Blocked on attempt 1 for '사과'
+2026-02-21 03:11:16,304 [INFO] coupang_search: [W2]   Retrying in 5.0s...
+2026-02-21 03:11:22,898 [WARNING] coupang_search: [W1]   Blocked on attempt 2 for '레드향'
+2026-02-21 03:11:22,898 [INFO] coupang_search: [W1]   Retrying in 15.0s...
+2026-02-21 03:11:24,602 [WARNING] coupang_search: [W2]   Blocked on attempt 2 for '사과'
+2026-02-21 03:11:24,602 [INFO] coupang_search: [W2]   Retrying in 15.0s...
+2026-02-21 03:11:41,108 [WARNING] coupang_search: [W1]   Blocked on attempt 3 for '레드향'
+2026-02-21 03:11:41,108 [ERROR] coupang_search: [W1]   All retries failed for '레드향'
+2026-02-21 03:11:41,109 [WARNING] coupang_search: [W1]   No products found for '레드향'
+2026-02-21 03:11:42,823 [WARNING] coupang_search: [W2]   Blocked on attempt 3 for '사과'
+2026-02-21 03:11:42,823 [ERROR] coupang_search: [W2]   All retries failed for '사과'
+2026-02-21 03:11:42,825 [WARNING] coupang_search: [W2]   No products found for '사과'
+2026-02-21 03:11:47,360 [INFO] coupang_search: [W1] [2/84] Searching: '귤' (Naver rank #4)
+2026-02-21 03:11:47,367 [INFO] coupang_search: [W2] [2/83] Searching: '천혜향' (Naver rank #5)
+2026-02-21 03:11:50,672 [WARNING] coupang_search: [W1]   Blocked on attempt 1 for '귤'
+2026-02-21 03:11:50,672 [WARNING] coupang_search: [W2]   Blocked on attempt 1 for '천혜향'
+2026-02-21 03:11:50,672 [INFO] coupang_search: [W1]   Retrying in 5.0s...
+2026-02-21 03:11:50,672 [INFO] coupang_search: [W2]   Retrying in 5.0s...
+2026-02-21 03:11:58,902 [WARNING] coupang_search: [W1]   Blocked on attempt 2 for '귤'
+2026-02-21 03:11:58,902 [INFO] coupang_search: [W1]   Retrying in 15.0s...
+2026-02-21 03:11:58,905 [WARNING] coupang_search: [W2]   Blocked on attempt 2 for '천혜향'
+2026-02-21 03:11:58,905 [INFO] coupang_search: [W2]   Retrying in 15.0s...
+2026-02-21 03:12:17,370 [WARNING] coupang_search: [W1]   Blocked on attempt 3 for '귤'
+2026-02-21 03:12:17,370 [ERROR] coupang_search: [W1]   All retries failed for '귤'
+2026-02-21 03:12:17,371 [WARNING] coupang_search: [W1]   No products found for '귤'
+2026-02-21 03:12:18,770 [WARNING] coupang_search: [W2]   Blocked on attempt 3 for '천혜향'
+2026-02-21 03:12:18,770 [ERROR] coupang_search: [W2]   All retries failed for '천혜향'
+2026-02-21 03:12:18,772 [WARNING] coupang_search: [W2]   No products found for '천혜향'
+2026-02-21 03:12:22,356 [INFO] coupang_search: [W1] [3/84] Searching: '딸기' (Naver rank #7)
+2026-02-21 03:12:25,245 [INFO] coupang_search: [W2] [3/83] Searching: '체리' (Naver rank #8)
+2026-02-21 03:12:25,770 [WARNING] coupang_search: [W1]   Blocked on attempt 1 for '딸기'
+2026-02-21 03:12:25,770 [INFO] coupang_search: [W1]   Retrying in 5.0s...
+2026-02-21 03:12:28,677 [WARNING] coupang_search: [W2]   Blocked on attempt 1 for '체리'
+2026-02-21 03:12:28,677 [INFO] coupang_search: [W2]   Retrying in 5.0s...
+2026-02-21 03:12:33,976 [WARNING] coupang_search: [W1]   Blocked on attempt 2 for '딸기'
+2026-02-21 03:12:33,976 [INFO] coupang_search: [W1]   Retrying in 15.0s...
+2026-02-21 03:12:36,893 [WARNING] coupang_search: [W2]   Blocked on attempt 2 for '체리'
+2026-02-21 03:12:36,893 [INFO] coupang_search: [W2]   Retrying in 15.0s...
+2026-02-21 03:12:52,174 [WARNING] coupang_search: [W1]   Blocked on attempt 3 for '딸기'
+2026-02-21 03:12:52,174 [ERROR] coupang_search: [W1]   All retries failed for '딸기'
+2026-02-21 03:12:52,175 [WARNING] coupang_search: [W1]   No products found for '딸기'
+2026-02-21 03:12:55,096 [WARNING] coupang_search: [W2]   Blocked on attempt 3 for '체리'
+2026-02-21 03:12:55,096 [ERROR] coupang_search: [W2]   All retries failed for '체리'
+2026-02-21 03:12:55,098 [WARNING] coupang_search: [W2]   No products found for '체리'
+2026-02-21 03:12:57,838 [INFO] coupang_search: [W1] [4/84] Searching: '과일선물세트' (Naver rank #10)
+2026-02-21 03:13:00,248 [INFO] coupang_search: [W2] [4/83] Searching: '배' (Naver rank #11)
+2026-02-21 03:13:01,139 [WARNING] coupang_search: [W1]   Blocked on attempt 1 for '과일선물세트'
+2026-02-21 03:13:01,139 [INFO] coupang_search: [W1]   Retrying in 5.0s...
+2026-02-21 03:13:03,543 [WARNING] coupang_search: [W2]   Blocked on attempt 1 for '배'
+2026-02-21 03:13:03,543 [INFO] coupang_search: [W2]   Retrying in 5.0s...
+2026-02-21 03:13:09,321 [WARNING] coupang_search: [W1]   Blocked on attempt 2 for '과일선물세트'
+2026-02-21 03:13:09,324 [INFO] coupang_search: [W1]   Retrying in 15.0s...
+2026-02-21 03:13:11,724 [WARNING] coupang_search: [W2]   Blocked on attempt 2 for '배'
+2026-02-21 03:13:11,725 [INFO] coupang_search: [W2]   Retrying in 15.0s...

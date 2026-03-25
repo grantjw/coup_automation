@@ -1,0 +1,4 @@
+#!/bin/bash
+# Open the start.command in Terminal.app — this is the reliable way on macOS
+APP_DIR="$(cd "$(dirname "$0")/../../.." && pwd)"
+open -a Terminal "$APP_DIR/start.command"

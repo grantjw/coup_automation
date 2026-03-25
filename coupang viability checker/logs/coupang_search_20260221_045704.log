@@ -1,0 +1,13 @@
+2026-02-21 04:57:04,746 [INFO] coupang_search: Resuming: 46 keywords already scraped, 204 remaining
+2026-02-21 04:57:04,746 [INFO] coupang_search: Starting Coupang first-pass scraping for 204 keywords with 1 parallel browser(s)
+2026-02-21 04:57:07,989 [INFO] coupang_search: [W1] Visiting Coupang homepage...
+2026-02-21 04:57:24,785 [INFO] coupang_search: [W1] Homepage loaded. Processing 204 keywords.
+2026-02-21 04:57:24,785 [INFO] coupang_search: [W1] [1/204] Searching: '댕유자' (Naver rank #47)
+2026-02-21 04:57:28,152 [WARNING] coupang_search: [W1]   Blocked on attempt 1 for '댕유자'
+2026-02-21 04:57:28,152 [INFO] coupang_search: [W1]   Retrying in 10.0s...
+2026-02-21 04:57:41,371 [WARNING] coupang_search: [W1]   Blocked on attempt 2 for '댕유자'
+2026-02-21 04:57:41,371 [INFO] coupang_search: [W1]   Retrying in 30.0s...
+2026-02-21 04:58:14,594 [WARNING] coupang_search: [W1]   Blocked on attempt 3 for '댕유자'
+2026-02-21 04:58:14,594 [ERROR] coupang_search: [W1]   All retries failed for '댕유자'
+2026-02-21 04:58:14,596 [WARNING] coupang_search: [W1]   No products found for '댕유자'
+2026-02-21 04:58:14,597 [INFO] coupang_search: [W1]   Block detected — quitting browser and cooling down 5 minutes (zero traffic)...

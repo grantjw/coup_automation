@@ -1,0 +1,20 @@
+2026-02-21 02:20:00,087 [INFO] coupang_search: Starting Coupang first-pass scraping for 3 keywords with 3 parallel browser(s)
+2026-02-21 02:20:03,110 [INFO] coupang_search: [W1] Visiting Coupang homepage...
+2026-02-21 02:20:06,171 [INFO] coupang_search: [W2] Visiting Coupang homepage...
+2026-02-21 02:20:08,007 [INFO] coupang_search: [W1] Homepage loaded. Processing 1 keywords.
+2026-02-21 02:20:08,008 [INFO] coupang_search: [W1] [1/1] Searching: '레드향' (Naver rank #1)
+2026-02-21 02:20:09,340 [INFO] coupang_search: [W3] Visiting Coupang homepage...
+2026-02-21 02:20:13,608 [INFO] coupang_search: [W2] Homepage loaded. Processing 1 keywords.
+2026-02-21 02:20:13,609 [INFO] coupang_search: [W2] [1/1] Searching: '사과' (Naver rank #2)
+2026-02-21 02:20:14,251 [INFO] coupang_search: [W3] Homepage loaded. Processing 1 keywords.
+2026-02-21 02:20:14,251 [INFO] coupang_search: [W3] [1/1] Searching: '귤10kg' (Naver rank #3)
+2026-02-21 02:20:20,432 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 02:20:21,496 [INFO] coupang_search: [W2]   Found 36 products for '사과'
+2026-02-21 02:20:21,645 [INFO] coupang_search: Worker 2 finished with 36 products
+2026-02-21 02:20:26,314 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 02:20:27,292 [INFO] coupang_search: [W1]   Found 36 products for '레드향'
+2026-02-21 02:20:27,429 [INFO] coupang_search: Worker 1 finished with 36 products
+2026-02-21 02:20:33,996 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 02:20:35,034 [INFO] coupang_search: [W3]   Found 36 products for '귤10kg'
+2026-02-21 02:20:35,176 [INFO] coupang_search: Worker 3 finished with 36 products
+2026-02-21 02:20:35,176 [INFO] coupang_search: First pass complete. Total products scraped: 108

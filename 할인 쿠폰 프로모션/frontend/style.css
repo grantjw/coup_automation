@@ -1,0 +1,118 @@
+.input-field {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    color: #374151;
+    background-color: white;
+    transition: border-color 0.15s ease;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.input-field:disabled {
+    background-color: #f3f4f6;
+    cursor: not-allowed;
+}
+
+.status-success {
+    color: #059669;
+    font-weight: 600;
+}
+
+.status-failed {
+    color: #dc2626;
+    font-weight: 600;
+}
+
+.status-running {
+    color: #d97706;
+    font-weight: 600;
+}
+
+.option-history-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.375rem 0.5rem;
+    background: #f9fafb;
+    border-radius: 0.375rem;
+    font-size: 0.8125rem;
+}
+
+.option-history-item:hover {
+    background: #f3f4f6;
+}
+
+.option-history-item .use-btn {
+    padding: 0.125rem 0.5rem;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 0.25rem;
+    font-size: 0.75rem;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.option-history-item .use-btn:hover {
+    background: #2563eb;
+}
+
+#log-output .log-line {
+    margin: 0;
+    padding: 1px 0;
+    line-height: 1.5;
+}
+
+/* Spinner for running state */
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.spinner {
+    display: inline-block;
+    width: 1rem;
+    height: 1rem;
+    border: 2px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+    border-top-color: white;
+    animation: spin 0.6s linear infinite;
+    vertical-align: middle;
+    margin-right: 0.5rem;
+}
+
+/* Tab navigation */
+.tab-btn {
+    padding: 0.5rem 1.25rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #6b7280;
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+    background: none;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    transition: all 0.15s;
+}
+
+.tab-btn:hover {
+    color: #374151;
+}
+
+.tab-active {
+    color: #2563eb;
+    border-bottom-color: #2563eb;
+}
+
+/* Pulse animation for timeline */
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+}

@@ -1,0 +1,23 @@
+fastapi==0.115.8
+uvicorn[standard]==0.34.0
+pydantic==2.10.6
+pydantic-settings==2.8.0
+SQLAlchemy==2.0.38
+greenlet==3.1.1
+aiosqlite==0.21.0
+httpx==0.28.1
+PyYAML==6.0.2
+rapidfuzz==3.11.0
+python-dotenv==1.0.1
+python-multipart==0.0.22
+beautifulsoup4==4.12.3
+lxml==5.3.1
+
+# Web download mode (headless browser login + Excel download)
+playwright==1.50.0
+openpyxl==3.1.5
+
+# Private Sheets mode (optional; only needed if you use access_mode=api_private)
+google-auth==2.38.0
+google-api-python-client==2.160.0
+

@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "발주서등록",
+  "version": "1.0.1",
+  "description": "발주서 샘플과 쿠팡 리스트를 업로드하여 Zain 발주서 엑셀을 자동 생성합니다.",
+  "action": {
+    "default_title": "발주서등록",
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "downloads"
+  ]
+}

@@ -1,0 +1,7 @@
+2026-02-21 00:35:20,310 [INFO] coupang_search: Starting Coupang first-pass scraping for 1 keywords
+2026-02-21 00:35:24,778 [INFO] coupang_search: Visiting Coupang homepage to establish session...
+2026-02-21 00:35:29,118 [INFO] coupang_search: Homepage loaded: 로켓배송으로 빠르게, 로켓와우 멤버십으로 할인과 무료 반품까지 | 쿠팡
+2026-02-21 00:35:29,118 [INFO] coupang_search: [1/1] Searching: '사과' (Naver rank #1)
+2026-02-21 00:35:32,857 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 00:35:33,975 [INFO] coupang_search:   Found 36 products for '사과'
+2026-02-21 00:35:34,233 [INFO] coupang_search: First pass complete. Total products scraped: 36

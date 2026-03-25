@@ -1,0 +1,14 @@
+2026-02-21 00:24:35,680 [INFO] naver_scraper: Starting Naver DataLab scraping for top 20 keywords
+2026-02-21 00:24:37,123 [INFO] naver_scraper: Navigating to https://datalab.naver.com/shoppingInsight/sCategory.naver
+2026-02-21 00:24:41,462 [INFO] naver_scraper: Navigating category tree: 분야 > 농산물 > 과일
+2026-02-21 00:24:41,756 [INFO] naver_scraper: Clicked category dropdown via text '분야'
+2026-02-21 00:25:13,474 [ERROR] naver_scraper: Could not select '농산물': Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("text=농산물").first
+
+2026-02-21 00:25:13,483 [INFO] naver_scraper: Page HTML dumped to /Users/ab180/Desktop/고효율/coupang viability checker/logs/naver_category_step2_2026-02-21T00-25-13.474942.html
+2026-02-21 00:25:13,483 [ERROR] naver_scraper: Naver scraping failed: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("text=농산물").first
+
+2026-02-21 00:25:13,489 [INFO] naver_scraper: Page HTML dumped to /Users/ab180/Desktop/고효율/coupang viability checker/logs/naver_error_2026-02-21T00-25-13.483898.html

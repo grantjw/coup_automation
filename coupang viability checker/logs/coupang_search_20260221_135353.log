@@ -1,0 +1,363 @@
+2026-02-21 13:53:53,282 [INFO] coupang_search: Resuming: 90 keywords already scraped, 160 remaining
+2026-02-21 13:53:53,282 [INFO] coupang_search: Starting Coupang first-pass scraping for 160 keywords with 1 parallel browser(s)
+2026-02-21 13:53:58,133 [INFO] coupang_search: [W1] Visiting Coupang homepage...
+2026-02-21 13:54:04,066 [INFO] coupang_search: [W1] Homepage loaded. Processing 160 keywords.
+2026-02-21 13:54:04,066 [INFO] coupang_search: [W1] [1/160] Searching: '한라봉선물세트' (Naver rank #91)
+2026-02-21 13:54:09,858 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 13:54:10,723 [INFO] coupang_search: [W1]   Found 36 products for '한라봉선물세트'
+2026-02-21 13:54:27,128 [INFO] coupang_search: [W1] [2/160] Searching: '불로초감귤' (Naver rank #92)
+2026-02-21 13:54:32,521 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 13:54:33,287 [INFO] coupang_search: [W1]   Found 36 products for '불로초감귤'
+2026-02-21 13:54:55,307 [INFO] coupang_search: [W1] [3/160] Searching: '천해향' (Naver rank #93)
+2026-02-21 13:55:00,785 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 13:55:01,574 [INFO] coupang_search: [W1]   Found 36 products for '천해향'
+2026-02-21 13:55:18,973 [INFO] coupang_search: [W1] [4/160] Searching: '망고선물세트' (Naver rank #94)
+2026-02-21 13:55:25,259 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 13:55:26,005 [INFO] coupang_search: [W1]   Found 36 products for '망고선물세트'
+2026-02-21 13:55:47,948 [INFO] coupang_search: [W1] [5/160] Searching: '자두' (Naver rank #95)
+2026-02-21 13:55:53,433 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 13:55:54,112 [INFO] coupang_search: [W1]   Found 36 products for '자두'
+2026-02-21 13:56:12,061 [INFO] coupang_search: [W1] [6/160] Searching: '애플망고선물세트' (Naver rank #96)
+2026-02-21 13:56:17,337 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 13:56:18,089 [INFO] coupang_search: [W1]   Found 36 products for '애플망고선물세트'
+2026-02-21 13:56:37,459 [INFO] coupang_search: [W1] [7/160] Searching: '못난이사과10kg' (Naver rank #97)
+2026-02-21 13:56:42,917 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 13:56:43,667 [INFO] coupang_search: [W1]   Found 36 products for '못난이사과10kg'
+2026-02-21 13:57:00,679 [INFO] coupang_search: [W1] [8/160] Searching: '다우렁효돈감귤' (Naver rank #98)
+2026-02-21 13:57:06,111 [DEBUG] coupang_search:   Found 35 product items on page
+2026-02-21 13:57:06,845 [INFO] coupang_search: [W1]   Found 35 products for '다우렁효돈감귤'
+2026-02-21 13:57:22,719 [INFO] coupang_search: [W1] [9/160] Searching: '사과5kg' (Naver rank #99)
+2026-02-21 13:57:28,255 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 13:57:29,026 [INFO] coupang_search: [W1]   Found 36 products for '사과5kg'
+2026-02-21 13:57:50,140 [INFO] coupang_search: [W1] [10/160] Searching: '패션후르츠' (Naver rank #100)
+2026-02-21 13:57:55,449 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 13:57:56,198 [INFO] coupang_search: [W1]   Found 36 products for '패션후르츠'
+2026-02-21 13:58:13,515 [INFO] coupang_search: [W1] [11/160] Searching: '깨비농원' (Naver rank #101)
+2026-02-21 13:58:18,801 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 13:58:19,525 [INFO] coupang_search: [W1]   Found 36 products for '깨비농원'
+2026-02-21 13:58:36,333 [INFO] coupang_search: [W1] [12/160] Searching: '대추방울토마토' (Naver rank #102)
+2026-02-21 13:58:41,664 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 13:58:42,442 [INFO] coupang_search: [W1]   Found 36 products for '대추방울토마토'
+2026-02-21 13:59:06,348 [INFO] coupang_search: [W1] [13/160] Searching: '나주배7.5kg' (Naver rank #103)
+2026-02-21 13:59:11,858 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 13:59:12,611 [INFO] coupang_search: [W1]   Found 36 products for '나주배7.5kg'
+2026-02-21 13:59:33,549 [INFO] coupang_search: [W1] [14/160] Searching: '망고스틴' (Naver rank #104)
+2026-02-21 13:59:38,797 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 13:59:39,471 [INFO] coupang_search: [W1]   Found 36 products for '망고스틴'
+2026-02-21 14:00:01,743 [INFO] coupang_search: [W1] [15/160] Searching: '딸기선물세트' (Naver rank #105)
+2026-02-21 14:00:07,287 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:00:07,992 [INFO] coupang_search: [W1]   Found 36 products for '딸기선물세트'
+2026-02-21 14:00:25,866 [INFO] coupang_search: [W1] [16/160] Searching: '홍시' (Naver rank #106)
+2026-02-21 14:00:31,526 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:00:32,293 [INFO] coupang_search: [W1]   Found 36 products for '홍시'
+2026-02-21 14:00:55,095 [INFO] coupang_search: [W1] [17/160] Searching: '명절선물세트' (Naver rank #107)
+2026-02-21 14:01:10,802 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:01:11,720 [INFO] coupang_search: [W1]   Found 36 products for '명절선물세트'
+2026-02-21 14:01:35,655 [INFO] coupang_search: [W1] [18/160] Searching: '귤로장생레드향' (Naver rank #108)
+2026-02-21 14:01:46,775 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:01:47,703 [INFO] coupang_search: [W1]   Found 36 products for '귤로장생레드향'
+2026-02-21 14:02:03,941 [INFO] coupang_search: [W1] [19/160] Searching: '과일선물' (Naver rank #109)
+2026-02-21 14:02:16,768 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:02:17,643 [INFO] coupang_search: [W1]   Found 36 products for '과일선물'
+2026-02-21 14:02:35,783 [INFO] coupang_search: [W1] [20/160] Searching: '양구사과' (Naver rank #110)
+2026-02-21 14:02:47,865 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:02:48,739 [INFO] coupang_search: [W1]   Found 36 products for '양구사과'
+2026-02-21 14:03:05,187 [INFO] coupang_search: [W1] [21/160] Searching: '거창사과' (Naver rank #111)
+2026-02-21 14:03:15,681 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:03:16,511 [INFO] coupang_search: [W1]   Found 36 products for '거창사과'
+2026-02-21 14:03:31,974 [INFO] coupang_search: [W1] [22/160] Searching: '다사모농장귤10kg' (Naver rank #112)
+2026-02-21 14:03:40,115 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:03:41,002 [INFO] coupang_search: [W1]   Found 36 products for '다사모농장귤10kg'
+2026-02-21 14:03:58,622 [INFO] coupang_search: [W1] [23/160] Searching: '제스프리골드키위' (Naver rank #113)
+2026-02-21 14:04:10,909 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:04:11,810 [INFO] coupang_search: [W1]   Found 36 products for '제스프리골드키위'
+2026-02-21 14:04:29,985 [INFO] coupang_search: [W1] [24/160] Searching: '문경사과' (Naver rank #114)
+2026-02-21 14:04:40,925 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:04:41,815 [INFO] coupang_search: [W1]   Found 36 products for '문경사과'
+2026-02-21 14:05:03,517 [INFO] coupang_search: [W1] [25/160] Searching: '포도' (Naver rank #115)
+2026-02-21 14:05:17,362 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:05:18,260 [INFO] coupang_search: [W1]   Found 36 products for '포도'
+2026-02-21 14:05:33,675 [INFO] coupang_search: [W1] [26/160] Searching: '제주감귤' (Naver rank #116)
+2026-02-21 14:05:45,066 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:05:45,962 [INFO] coupang_search: [W1]   Found 36 products for '제주감귤'
+2026-02-21 14:06:03,215 [INFO] coupang_search: [W1] [27/160] Searching: '한라봉3kg' (Naver rank #117)
+2026-02-21 14:06:17,406 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:06:18,264 [INFO] coupang_search: [W1]   Found 36 products for '한라봉3kg'
+2026-02-21 14:06:42,856 [INFO] coupang_search: [W1] [28/160] Searching: '제주감귤10kg' (Naver rank #118)
+2026-02-21 14:06:48,104 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:06:48,855 [INFO] coupang_search: [W1]   Found 36 products for '제주감귤10kg'
+2026-02-21 14:07:09,838 [INFO] coupang_search: [W1] [29/160] Searching: '홍매향' (Naver rank #119)
+2026-02-21 14:07:15,143 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:07:15,903 [INFO] coupang_search: [W1]   Found 36 products for '홍매향'
+2026-02-21 14:07:34,944 [INFO] coupang_search: [W1] [30/160] Searching: '효돈감귤' (Naver rank #120)
+2026-02-21 14:07:40,425 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:07:41,183 [INFO] coupang_search: [W1]   Found 36 products for '효돈감귤'
+2026-02-21 14:07:41,183 [INFO] coupang_search: [W1]   Periodic break after 30 keywords...
+2026-02-21 14:09:48,348 [INFO] coupang_search: [W1] [31/160] Searching: '시나노골드사과' (Naver rank #121)
+2026-02-21 14:09:53,597 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:09:54,386 [INFO] coupang_search: [W1]   Found 36 products for '시나노골드사과'
+2026-02-21 14:10:17,305 [INFO] coupang_search: [W1] [32/160] Searching: '제주귤' (Naver rank #122)
+2026-02-21 14:10:23,034 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:10:23,833 [INFO] coupang_search: [W1]   Found 36 products for '제주귤'
+2026-02-21 14:10:46,151 [INFO] coupang_search: [W1] [33/160] Searching: '엔부사과' (Naver rank #123)
+2026-02-21 14:10:51,441 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:10:52,315 [INFO] coupang_search: [W1]   Found 36 products for '엔부사과'
+2026-02-21 14:11:11,806 [INFO] coupang_search: [W1] [34/160] Searching: '토마토5kg' (Naver rank #124)
+2026-02-21 14:11:17,192 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:11:17,961 [INFO] coupang_search: [W1]   Found 36 products for '토마토5kg'
+2026-02-21 14:11:42,293 [INFO] coupang_search: [W1] [35/160] Searching: '나주배5kg' (Naver rank #125)
+2026-02-21 14:11:47,700 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:11:48,476 [INFO] coupang_search: [W1]   Found 36 products for '나주배5kg'
+2026-02-21 14:12:07,120 [INFO] coupang_search: [W1] [36/160] Searching: '다사모농장' (Naver rank #126)
+2026-02-21 14:12:12,312 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:12:13,153 [INFO] coupang_search: [W1]   Found 36 products for '다사모농장'
+2026-02-21 14:12:29,271 [INFO] coupang_search: [W1] [37/160] Searching: '설향딸기' (Naver rank #127)
+2026-02-21 14:12:34,847 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:12:35,620 [INFO] coupang_search: [W1]   Found 36 products for '설향딸기'
+2026-02-21 14:12:54,958 [INFO] coupang_search: [W1] [38/160] Searching: '귤메달' (Naver rank #128)
+2026-02-21 14:13:00,312 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:13:00,933 [INFO] coupang_search: [W1]   Found 36 products for '귤메달'
+2026-02-21 14:13:23,927 [INFO] coupang_search: [W1] [39/160] Searching: '싱귤생귤' (Naver rank #129)
+2026-02-21 14:13:29,304 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:13:29,994 [INFO] coupang_search: [W1]   Found 36 products for '싱귤생귤'
+2026-02-21 14:13:52,876 [INFO] coupang_search: [W1] [40/160] Searching: '천혜향레드향' (Naver rank #130)
+2026-02-21 14:13:58,279 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:13:58,946 [INFO] coupang_search: [W1]   Found 36 products for '천혜향레드향'
+2026-02-21 14:14:17,777 [INFO] coupang_search: [W1] [41/160] Searching: '그린키위' (Naver rank #131)
+2026-02-21 14:14:23,432 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:14:24,231 [INFO] coupang_search: [W1]   Found 36 products for '그린키위'
+2026-02-21 14:14:40,494 [INFO] coupang_search: [W1] [42/160] Searching: '킹스베리딸기' (Naver rank #132)
+2026-02-21 14:14:45,882 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:14:46,653 [INFO] coupang_search: [W1]   Found 36 products for '킹스베리딸기'
+2026-02-21 14:15:05,240 [INFO] coupang_search: [W1] [43/160] Searching: '방울토마토2kg' (Naver rank #133)
+2026-02-21 14:15:10,625 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:15:11,406 [INFO] coupang_search: [W1]   Found 36 products for '방울토마토2kg'
+2026-02-21 14:15:33,489 [INFO] coupang_search: [W1] [44/160] Searching: '만다린귤' (Naver rank #134)
+2026-02-21 14:15:39,048 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:15:39,829 [INFO] coupang_search: [W1]   Found 36 products for '만다린귤'
+2026-02-21 14:15:56,394 [INFO] coupang_search: [W1] [45/160] Searching: '완숙토마토' (Naver rank #135)
+2026-02-21 14:16:01,870 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:16:02,684 [INFO] coupang_search: [W1]   Found 36 products for '완숙토마토'
+2026-02-21 14:16:17,766 [INFO] coupang_search: [W1] [46/160] Searching: '대저토마토짭짤이' (Naver rank #136)
+2026-02-21 14:16:23,125 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:16:23,921 [INFO] coupang_search: [W1]   Found 36 products for '대저토마토짭짤이'
+2026-02-21 14:16:41,932 [INFO] coupang_search: [W1] [47/160] Searching: '써니트한라봉' (Naver rank #137)
+2026-02-21 14:16:47,320 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:16:48,076 [INFO] coupang_search: [W1]   Found 36 products for '써니트한라봉'
+2026-02-21 14:17:10,268 [INFO] coupang_search: [W1] [48/160] Searching: '애플피치' (Naver rank #138)
+2026-02-21 14:17:15,636 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:17:16,433 [INFO] coupang_search: [W1]   Found 36 products for '애플피치'
+2026-02-21 14:17:34,664 [INFO] coupang_search: [W1] [49/160] Searching: '제주레몬' (Naver rank #139)
+2026-02-21 14:17:40,243 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:17:41,028 [INFO] coupang_search: [W1]   Found 36 products for '제주레몬'
+2026-02-21 14:18:02,774 [INFO] coupang_search: [W1] [50/160] Searching: '귤로장생' (Naver rank #140)
+2026-02-21 14:18:08,581 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:18:09,321 [INFO] coupang_search: [W1]   Found 36 products for '귤로장생'
+2026-02-21 14:18:27,895 [INFO] coupang_search: [W1] [51/160] Searching: '대저짭짤이토마토' (Naver rank #141)
+2026-02-21 14:18:33,361 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:18:34,140 [INFO] coupang_search: [W1]   Found 36 products for '대저짭짤이토마토'
+2026-02-21 14:18:54,898 [INFO] coupang_search: [W1] [52/160] Searching: '수플린' (Naver rank #142)
+2026-02-21 14:19:00,168 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:19:00,877 [INFO] coupang_search: [W1]   Found 36 products for '수플린'
+2026-02-21 14:19:19,984 [INFO] coupang_search: [W1] [53/160] Searching: '대봉' (Naver rank #143)
+2026-02-21 14:19:25,390 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:19:26,091 [INFO] coupang_search: [W1]   Found 36 products for '대봉'
+2026-02-21 14:19:50,457 [INFO] coupang_search: [W1] [54/160] Searching: '유기농귤' (Naver rank #144)
+2026-02-21 14:19:56,037 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:19:56,874 [INFO] coupang_search: [W1]   Found 36 products for '유기농귤'
+2026-02-21 14:20:13,171 [INFO] coupang_search: [W1] [55/160] Searching: '메리퀸딸기' (Naver rank #145)
+2026-02-21 14:20:18,672 [DEBUG] coupang_search:   Found 29 product items on page
+2026-02-21 14:20:19,252 [INFO] coupang_search: [W1]   Found 29 products for '메리퀸딸기'
+2026-02-21 14:20:43,208 [INFO] coupang_search: [W1] [56/160] Searching: '천혜향선물세트' (Naver rank #146)
+2026-02-21 14:20:48,762 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:20:49,592 [INFO] coupang_search: [W1]   Found 36 products for '천혜향선물세트'
+2026-02-21 14:21:08,032 [INFO] coupang_search: [W1] [57/160] Searching: '털보네사과' (Naver rank #147)
+2026-02-21 14:21:13,420 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:21:14,207 [INFO] coupang_search: [W1]   Found 36 products for '털보네사과'
+2026-02-21 14:21:33,157 [INFO] coupang_search: [W1] [58/160] Searching: '복분자' (Naver rank #148)
+2026-02-21 14:21:38,653 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:21:39,430 [INFO] coupang_search: [W1]   Found 36 products for '복분자'
+2026-02-21 14:21:58,055 [INFO] coupang_search: [W1] [59/160] Searching: '장수사과' (Naver rank #149)
+2026-02-21 14:22:03,403 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:22:04,182 [INFO] coupang_search: [W1]   Found 36 products for '장수사과'
+2026-02-21 14:22:25,544 [INFO] coupang_search: [W1] [60/160] Searching: '골드키위선물세트' (Naver rank #150)
+2026-02-21 14:22:30,868 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:22:31,604 [INFO] coupang_search: [W1]   Found 36 products for '골드키위선물세트'
+2026-02-21 14:22:31,604 [INFO] coupang_search: [W1]   Periodic break after 30 keywords...
+2026-02-21 14:24:20,878 [INFO] coupang_search: [W1] [61/160] Searching: '딸기1kg' (Naver rank #151)
+2026-02-21 14:24:26,182 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:24:26,974 [INFO] coupang_search: [W1]   Found 36 products for '딸기1kg'
+2026-02-21 14:24:43,275 [INFO] coupang_search: [W1] [62/160] Searching: '장길영사과' (Naver rank #152)
+2026-02-21 14:24:48,613 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:24:49,421 [INFO] coupang_search: [W1]   Found 36 products for '장길영사과'
+2026-02-21 14:25:05,578 [INFO] coupang_search: [W1] [63/160] Searching: '부사' (Naver rank #153)
+2026-02-21 14:25:11,037 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:25:11,851 [INFO] coupang_search: [W1]   Found 36 products for '부사'
+2026-02-21 14:25:34,373 [INFO] coupang_search: [W1] [64/160] Searching: '백향과' (Naver rank #154)
+2026-02-21 14:25:39,570 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:25:40,362 [INFO] coupang_search: [W1]   Found 36 products for '백향과'
+2026-02-21 14:25:57,598 [INFO] coupang_search: [W1] [65/160] Searching: '비가림감귤' (Naver rank #155)
+2026-02-21 14:26:02,938 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:26:03,592 [INFO] coupang_search: [W1]   Found 36 products for '비가림감귤'
+2026-02-21 14:26:18,778 [INFO] coupang_search: [W1] [66/160] Searching: '유기농사과' (Naver rank #156)
+2026-02-21 14:26:24,258 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:26:25,052 [INFO] coupang_search: [W1]   Found 36 products for '유기농사과'
+2026-02-21 14:26:46,569 [INFO] coupang_search: [W1] [67/160] Searching: '제주레드향' (Naver rank #157)
+2026-02-21 14:26:52,101 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:26:52,853 [INFO] coupang_search: [W1]   Found 36 products for '제주레드향'
+2026-02-21 14:27:15,323 [INFO] coupang_search: [W1] [68/160] Searching: '배선물세트7.5kg' (Naver rank #158)
+2026-02-21 14:27:20,880 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:27:21,634 [INFO] coupang_search: [W1]   Found 36 products for '배선물세트7.5kg'
+2026-02-21 14:27:43,146 [INFO] coupang_search: [W1] [69/160] Searching: '사과3kg' (Naver rank #159)
+2026-02-21 14:27:48,633 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:27:49,400 [INFO] coupang_search: [W1]   Found 36 products for '사과3kg'
+2026-02-21 14:28:09,298 [INFO] coupang_search: [W1] [70/160] Searching: '못난이한라봉10kg' (Naver rank #160)
+2026-02-21 14:28:14,806 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:28:15,591 [INFO] coupang_search: [W1]   Found 36 products for '못난이한라봉10kg'
+2026-02-21 14:28:31,131 [INFO] coupang_search: [W1] [71/160] Searching: '제주귤10kg' (Naver rank #161)
+2026-02-21 14:28:40,814 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:28:41,745 [INFO] coupang_search: [W1]   Found 36 products for '제주귤10kg'
+2026-02-21 14:29:06,459 [INFO] coupang_search: [W1] [72/160] Searching: '찌남이네' (Naver rank #162)
+2026-02-21 14:29:19,377 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:29:20,225 [INFO] coupang_search: [W1]   Found 36 products for '찌남이네'
+2026-02-21 14:29:38,460 [INFO] coupang_search: [W1] [73/160] Searching: '낑깡' (Naver rank #163)
+2026-02-21 14:29:49,076 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:29:49,854 [INFO] coupang_search: [W1]   Found 36 products for '낑깡'
+2026-02-21 14:30:07,841 [INFO] coupang_search: [W1] [74/160] Searching: '과일세트' (Naver rank #164)
+2026-02-21 14:30:19,806 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:30:20,701 [INFO] coupang_search: [W1]   Found 36 products for '과일세트'
+2026-02-21 14:30:43,830 [INFO] coupang_search: [W1] [75/160] Searching: '배5kg' (Naver rank #165)
+2026-02-21 14:30:56,339 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:30:57,246 [INFO] coupang_search: [W1]   Found 36 products for '배5kg'
+2026-02-21 14:31:18,064 [INFO] coupang_search: [W1] [76/160] Searching: '설날선물' (Naver rank #166)
+2026-02-21 14:31:29,015 [DEBUG] coupang_search:   Found 35 product items on page
+2026-02-21 14:31:29,868 [INFO] coupang_search: [W1]   Found 35 products for '설날선물'
+2026-02-21 14:31:51,764 [INFO] coupang_search: [W1] [77/160] Searching: '성주참외' (Naver rank #167)
+2026-02-21 14:32:04,949 [DEBUG] coupang_search:   Found 35 product items on page
+2026-02-21 14:32:05,787 [INFO] coupang_search: [W1]   Found 35 products for '성주참외'
+2026-02-21 14:32:27,566 [INFO] coupang_search: [W1] [78/160] Searching: '못난이귤10kg' (Naver rank #168)
+2026-02-21 14:32:39,658 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:32:40,534 [INFO] coupang_search: [W1]   Found 36 products for '못난이귤10kg'
+2026-02-21 14:32:59,188 [INFO] coupang_search: [W1] [79/160] Searching: '스테비아토마토' (Naver rank #169)
+2026-02-21 14:33:09,894 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:33:10,776 [INFO] coupang_search: [W1]   Found 36 products for '스테비아토마토'
+2026-02-21 14:33:33,492 [INFO] coupang_search: [W1] [80/160] Searching: '생체리' (Naver rank #170)
+2026-02-21 14:33:45,187 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:33:46,043 [INFO] coupang_search: [W1]   Found 36 products for '생체리'
+2026-02-21 14:34:02,495 [INFO] coupang_search: [W1] [81/160] Searching: '그린망고' (Naver rank #171)
+2026-02-21 14:34:15,856 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:34:16,739 [INFO] coupang_search: [W1]   Found 36 products for '그린망고'
+2026-02-21 14:34:33,570 [INFO] coupang_search: [W1] [82/160] Searching: '제주한라봉' (Naver rank #172)
+2026-02-21 14:34:44,354 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:34:45,214 [INFO] coupang_search: [W1]   Found 36 products for '제주한라봉'
+2026-02-21 14:35:02,007 [INFO] coupang_search: [W1] [83/160] Searching: '산하홍' (Naver rank #173)
+2026-02-21 14:35:10,402 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:35:11,209 [INFO] coupang_search: [W1]   Found 36 products for '산하홍'
+2026-02-21 14:35:28,391 [INFO] coupang_search: [W1] [84/160] Searching: '예산사과' (Naver rank #174)
+2026-02-21 14:35:38,988 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:35:39,765 [INFO] coupang_search: [W1]   Found 36 products for '예산사과'
+2026-02-21 14:35:58,826 [INFO] coupang_search: [W1] [85/160] Searching: '천혜향3kg' (Naver rank #175)
+2026-02-21 14:36:11,178 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:36:12,041 [INFO] coupang_search: [W1]   Found 36 products for '천혜향3kg'
+2026-02-21 14:36:33,399 [INFO] coupang_search: [W1] [86/160] Searching: '루비벨토마토' (Naver rank #176)
+2026-02-21 14:36:43,666 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:36:44,478 [INFO] coupang_search: [W1]   Found 36 products for '루비벨토마토'
+2026-02-21 14:37:04,567 [INFO] coupang_search: [W1] [87/160] Searching: '명절과일세트' (Naver rank #177)
+2026-02-21 14:37:16,139 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:37:17,015 [INFO] coupang_search: [W1]   Found 36 products for '명절과일세트'
+2026-02-21 14:37:33,778 [INFO] coupang_search: [W1] [88/160] Searching: '레드키위' (Naver rank #178)
+2026-02-21 14:37:45,387 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:37:46,163 [INFO] coupang_search: [W1]   Found 36 products for '레드키위'
+2026-02-21 14:38:04,787 [INFO] coupang_search: [W1] [89/160] Searching: '나주배선물세트' (Naver rank #179)
+2026-02-21 14:38:17,365 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:38:18,225 [INFO] coupang_search: [W1]   Found 36 products for '나주배선물세트'
+2026-02-21 14:38:35,295 [INFO] coupang_search: [W1] [90/160] Searching: '성전귤' (Naver rank #180)
+2026-02-21 14:38:43,885 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:38:44,764 [INFO] coupang_search: [W1]   Found 36 products for '성전귤'
+2026-02-21 14:38:44,765 [INFO] coupang_search: [W1]   Periodic break after 30 keywords...
+2026-02-21 14:40:29,031 [INFO] coupang_search: [W1] [91/160] Searching: '착한보부상점' (Naver rank #181)
+2026-02-21 14:40:41,839 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:40:42,687 [INFO] coupang_search: [W1]   Found 36 products for '착한보부상점'
+2026-02-21 14:41:06,980 [INFO] coupang_search: [W1] [92/160] Searching: '산지애사과' (Naver rank #182)
+2026-02-21 14:41:20,935 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:41:21,806 [INFO] coupang_search: [W1]   Found 36 products for '산지애사과'
+2026-02-21 14:41:37,336 [INFO] coupang_search: [W1] [93/160] Searching: '공샘이귤' (Naver rank #183)
+2026-02-21 14:41:49,613 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:41:50,501 [INFO] coupang_search: [W1]   Found 36 products for '공샘이귤'
+2026-02-21 14:42:06,807 [INFO] coupang_search: [W1] [94/160] Searching: '배7.5kg' (Naver rank #184)
+2026-02-21 14:42:19,514 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:42:20,350 [INFO] coupang_search: [W1]   Found 36 products for '배7.5kg'
+2026-02-21 14:42:39,879 [INFO] coupang_search: [W1] [95/160] Searching: '체리5kg' (Naver rank #185)
+2026-02-21 14:42:54,788 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:42:55,735 [INFO] coupang_search: [W1]   Found 36 products for '체리5kg'
+2026-02-21 14:43:18,289 [INFO] coupang_search: [W1] [96/160] Searching: '레드용과' (Naver rank #186)
+2026-02-21 14:43:31,307 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:43:32,115 [INFO] coupang_search: [W1]   Found 36 products for '레드용과'
+2026-02-21 14:43:51,407 [INFO] coupang_search: [W1] [97/160] Searching: '토마토10kg' (Naver rank #187)
+2026-02-21 14:44:05,114 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:44:06,069 [INFO] coupang_search: [W1]   Found 36 products for '토마토10kg'
+2026-02-21 14:44:29,897 [INFO] coupang_search: [W1] [98/160] Searching: '설선물과일' (Naver rank #188)
+2026-02-21 14:44:41,146 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:44:42,028 [INFO] coupang_search: [W1]   Found 36 products for '설선물과일'
+2026-02-21 14:45:02,145 [INFO] coupang_search: [W1] [99/160] Searching: '홍천사과' (Naver rank #189)
+2026-02-21 14:45:13,842 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:45:14,689 [INFO] coupang_search: [W1]   Found 36 products for '홍천사과'
+2026-02-21 14:45:33,754 [INFO] coupang_search: [W1] [100/160] Searching: '제주천혜향' (Naver rank #190)
+2026-02-21 14:45:44,713 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:45:45,609 [INFO] coupang_search: [W1]   Found 36 products for '제주천혜향'
+2026-02-21 14:46:02,104 [INFO] coupang_search: [W1] [101/160] Searching: '홍귤' (Naver rank #191)
+2026-02-21 14:46:13,257 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:46:14,064 [INFO] coupang_search: [W1]   Found 36 products for '홍귤'
+2026-02-21 14:46:34,319 [INFO] coupang_search: [W1] [102/160] Searching: '감귤5kg' (Naver rank #192)
+2026-02-21 14:46:44,787 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:46:45,709 [INFO] coupang_search: [W1]   Found 36 products for '감귤5kg'
+2026-02-21 14:47:01,814 [INFO] coupang_search: [W1] [103/160] Searching: '만년설딸기' (Naver rank #193)
+2026-02-21 14:47:15,094 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:47:15,964 [INFO] coupang_search: [W1]   Found 36 products for '만년설딸기'
+2026-02-21 14:47:31,225 [INFO] coupang_search: [W1] [104/160] Searching: '유나네농장' (Naver rank #194)
+2026-02-21 14:47:44,220 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:47:45,098 [INFO] coupang_search: [W1]   Found 36 products for '유나네농장'
+2026-02-21 14:48:02,717 [INFO] coupang_search: [W1] [105/160] Searching: '사과선물' (Naver rank #195)
+2026-02-21 14:48:18,652 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:48:19,593 [INFO] coupang_search: [W1]   Found 36 products for '사과선물'
+2026-02-21 14:48:40,897 [INFO] coupang_search: [W1] [106/160] Searching: '고당도귤' (Naver rank #196)
+2026-02-21 14:48:52,474 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:48:53,370 [INFO] coupang_search: [W1]   Found 36 products for '고당도귤'
+2026-02-21 14:49:15,192 [INFO] coupang_search: [W1] [107/160] Searching: '황금향10kg' (Naver rank #197)
+2026-02-21 14:49:28,151 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:49:28,969 [INFO] coupang_search: [W1]   Found 36 products for '황금향10kg'
+2026-02-21 14:49:52,679 [INFO] coupang_search: [W1] [108/160] Searching: '겨울복숭아' (Naver rank #198)
+2026-02-21 14:50:06,735 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:50:07,586 [INFO] coupang_search: [W1]   Found 36 products for '겨울복숭아'
+2026-02-21 14:50:28,535 [INFO] coupang_search: [W1] [109/160] Searching: '우리향' (Naver rank #199)
+2026-02-21 14:50:41,385 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:50:42,273 [INFO] coupang_search: [W1]   Found 36 products for '우리향'
+2026-02-21 14:51:03,772 [INFO] coupang_search: [W1] [110/160] Searching: '감홍사과' (Naver rank #200)
+2026-02-21 14:51:13,657 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 14:51:14,515 [INFO] coupang_search: [W1]   Found 36 products for '감홍사과'
+2026-02-21 14:51:38,434 [INFO] coupang_search: [W1] [111/160] Searching: '설사과선물세트' (Naver rank #201)
+2026-02-21 14:51:38,723 [ERROR] coupang_search: Worker 1 failed: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.76); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   undetected_chromedriver             0x00000001034093d8 undetected_chromedriver + 6730712
+1   undetected_chromedriver             0x0000000103400c0a undetected_chromedriver + 6695946
+2   undetected_chromedriver             0x0000000102e0ccf5 undetected_chromedriver + 453877
+3   undetected_chromedriver             0x0000000102df2b0d undetected_chromedriver + 346893
+4   undetected_chromedriver             0x0000000102e1bfb6 undetected_chromedriver + 516022
+5   undetected_chromedriver             0x0000000102e90750 undetected_chromedriver + 993104
+6   undetected_chromedriver             0x0000000102eaa388 undetected_chromedriver + 1098632
+7   undetected_chromedriver             0x0000000102e53774 undetected_chromedriver + 743284
+8   undetected_chromedriver             0x0000000102e54521 undetected_chromedriver + 746785
+9   undetected_chromedriver             0x00000001033c24a1 undetected_chromedriver + 6440097
+10  undetected_chromedriver             0x00000001033c687a undetected_chromedriver + 6457466
+11  undetected_chromedriver             0x00000001033a2159 undetected_chromedriver + 6308185
+12  undetected_chromedriver             0x00000001033c72d8 undetected_chromedriver + 6460120
+13  undetected_chromedriver             0x0000000103390ac0 undetected_chromedriver + 6236864
+14  undetected_chromedriver             0x00000001033ed4b8 undetected_chromedriver + 6616248
+15  undetected_chromedriver             0x00000001033ed672 undetected_chromedriver + 6616690
+16  undetected_chromedriver             0x0000000103400816 undetected_chromedriver + 6694934
+17  libsystem_pthread.dylib             0x00007ff81661adf1 _pthread_start + 99
+18  libsystem_pthread.dylib             0x00007ff816616857 thread_start + 15
+
+2026-02-21 14:51:38,723 [INFO] coupang_search: First pass complete. Total products scraped: 0

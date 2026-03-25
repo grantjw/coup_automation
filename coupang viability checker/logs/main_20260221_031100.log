@@ -1,0 +1,6 @@
+2026-02-21 03:11:00,525 [INFO] main: === FULL MODE: 250 keywords ===
+2026-02-21 03:11:00,525 [INFO] main: --- Step 1: Scraping Naver DataLab keywords ---
+2026-02-21 03:11:00,538 [INFO] main: Loaded 500 keywords from CSV.
+2026-02-21 03:11:00,538 [INFO] main: Using 500 previously scraped Naver keywords.
+2026-02-21 03:11:00,538 [INFO] main: Using top 250 keywords for Coupang scraping.
+2026-02-21 03:11:00,538 [INFO] main: --- Step 2: Coupang first pass (search results) ---

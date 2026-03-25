@@ -1,0 +1,11 @@
+2026-02-21 02:13:30,951 [INFO] main: === TEST MODE: 3 keywords ===
+2026-02-21 02:13:30,951 [INFO] main: --- Step 1: Scraping Naver DataLab keywords ---
+2026-02-21 02:13:30,962 [INFO] main: Loaded 500 keywords from CSV.
+2026-02-21 02:13:30,962 [INFO] main: Using 500 previously scraped Naver keywords.
+2026-02-21 02:13:30,962 [INFO] main: Using top 3 keywords for Coupang scraping.
+2026-02-21 02:13:30,962 [INFO] main: --- Step 2: Coupang first pass (search results) ---
+2026-02-21 02:13:58,817 [INFO] main: First pass yielded 72 products.
+2026-02-21 02:13:58,817 [INFO] main: --- Step 3: Coupang second pass (product pages) ---
+2026-02-21 02:19:17,282 [INFO] main: Second pass processed 48 product URLs.
+2026-02-21 02:19:17,284 [INFO] main: --- Pipeline complete! ---
+2026-02-21 02:19:17,284 [INFO] main: Results saved to /Users/ab180/Desktop/고효율/coupang viability checker/data/

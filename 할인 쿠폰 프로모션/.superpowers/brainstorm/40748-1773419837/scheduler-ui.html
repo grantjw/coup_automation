@@ -1,0 +1,154 @@
+<h2>Scheduler Dashboard — UI Design</h2>
+<p class="subtitle">This is the main view when you open the app. Each schedule is a card with its timeline.</p>
+
+<div class="mockup">
+  <div class="mockup-header">쿠폰 자동 갱신 — Scheduler</div>
+  <div class="mockup-body" style="background:#f9fafb; padding:20px; font-family:system-ui,-apple-system,sans-serif; font-size:13px;">
+
+    <!-- Top bar -->
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+      <div>
+        <span style="font-size:18px; font-weight:700; color:#1f2937;">스케줄 관리</span>
+        <span style="background:#dcfce7; color:#166534; padding:2px 8px; border-radius:10px; font-size:11px; margin-left:8px;">2 활성</span>
+      </div>
+      <button style="background:#2563eb; color:white; border:none; padding:8px 16px; border-radius:6px; font-size:13px; cursor:pointer;">+ 새 스케줄</button>
+    </div>
+
+    <!-- Schedule Card 1 -->
+    <div style="background:white; border-radius:8px; border:1px solid #e5e7eb; padding:16px; margin-bottom:12px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <div>
+          <span style="font-weight:600; font-size:15px; color:#1f2937;">🍉 수박 특가 할인</span>
+          <span style="background:#dcfce7; color:#166534; padding:2px 8px; border-radius:10px; font-size:11px; margin-left:8px;">실행중</span>
+        </div>
+        <div style="display:flex; gap:6px;">
+          <button style="background:#f3f4f6; border:1px solid #d1d5db; padding:4px 10px; border-radius:4px; font-size:11px; cursor:pointer;">일시정지</button>
+          <button style="background:#f3f4f6; border:1px solid #d1d5db; padding:4px 10px; border-radius:4px; font-size:11px; cursor:pointer;">설정</button>
+        </div>
+      </div>
+
+      <!-- Config summary -->
+      <div style="display:flex; gap:16px; font-size:11px; color:#6b7280; margin-bottom:12px; flex-wrap:wrap;">
+        <span>📅 3/14 ~ 5/7</span>
+        <span>💰 30% (최대 3,000원)</span>
+        <span>🏷️ 옵션 3개</span>
+        <span>📊 진행: 12/54일</span>
+      </div>
+
+      <!-- Timeline -->
+      <div style="margin-bottom:8px;">
+        <div style="display:flex; align-items:center; gap:4px; margin-bottom:6px;">
+          <span style="font-size:11px; color:#6b7280; width:60px;">타임라인</span>
+          <div style="flex:1; height:20px; background:#f3f4f6; border-radius:4px; display:flex; overflow:hidden;">
+            <!-- Past coupons (green) -->
+            <div style="width:18%; background:#22c55e; display:flex; align-items:center; justify-content:center;">
+              <span style="color:white; font-size:9px;">12일</span>
+            </div>
+            <!-- Current coupon (blue, animated) -->
+            <div style="width:2%; background:#3b82f6; position:relative;">
+              <div style="position:absolute; right:-2px; top:-2px; bottom:-2px; width:4px; background:#3b82f6; border-radius:2px; animation:pulse 2s infinite;"></div>
+            </div>
+            <!-- Future (gray) -->
+            <div style="flex:1; display:flex; align-items:center; justify-content:center;">
+              <span style="color:#9ca3af; font-size:9px;">42일 남음</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Current coupon info -->
+      <div style="background:#eff6ff; border-radius:6px; padding:10px 12px; display:flex; justify-content:space-between; align-items:center;">
+        <div>
+          <span style="font-size:11px; color:#3b82f6; font-weight:600;">현재 쿠폰 #90352477</span>
+          <span style="font-size:11px; color:#6b7280; margin-left:8px;">3/26 00:00 ~ 3/27 00:00</span>
+        </div>
+        <div style="text-align:right;">
+          <span style="font-size:11px; color:#6b7280;">다음 생성:</span>
+          <span style="font-size:11px; color:#1f2937; font-weight:600;">6시간 23분 후</span>
+        </div>
+      </div>
+
+      <!-- Recent history (collapsible) -->
+      <details style="margin-top:8px;">
+        <summary style="font-size:11px; color:#6b7280; cursor:pointer;">최근 이력 (12개)</summary>
+        <div style="margin-top:6px; font-size:11px;">
+          <div style="display:flex; justify-content:space-between; padding:4px 0; border-bottom:1px solid #f3f4f6;">
+            <span style="color:#22c55e;">✓</span>
+            <span style="color:#374151; flex:1; margin-left:8px;">#90352470 — 3/25 00:00~3/26 00:00</span>
+            <span style="color:#9ca3af;">성공</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; padding:4px 0; border-bottom:1px solid #f3f4f6;">
+            <span style="color:#22c55e;">✓</span>
+            <span style="color:#374151; flex:1; margin-left:8px;">#90352465 — 3/24 00:00~3/25 00:00</span>
+            <span style="color:#9ca3af;">성공</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; padding:4px 0; border-bottom:1px solid #f3f4f6;">
+            <span style="color:#ef4444;">✗</span>
+            <span style="color:#374151; flex:1; margin-left:8px;">#90352460 — 3/23 00:00~3/24 00:00</span>
+            <span style="color:#ef4444;">CIR14 충돌</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; padding:4px 0; border-bottom:1px solid #f3f4f6;">
+            <span style="color:#f59e0b;">⚠</span>
+            <span style="color:#374151; flex:1; margin-left:8px;">3/22 09:00 — 갭 발생 (9시간)</span>
+            <span style="color:#f59e0b;">노트북 절전</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; padding:4px 0;">
+            <span style="color:#22c55e;">✓</span>
+            <span style="color:#374151; flex:1; margin-left:8px;">#90352455 — 3/22 09:00~3/23 00:00</span>
+            <span style="color:#9ca3af;">성공 (갭 복구)</span>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <!-- Schedule Card 2 -->
+    <div style="background:white; border-radius:8px; border:1px solid #e5e7eb; padding:16px; margin-bottom:12px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <div>
+          <span style="font-weight:600; font-size:15px; color:#1f2937;">🍓 딸기 시즌 특가</span>
+          <span style="background:#fef9c3; color:#854d0e; padding:2px 8px; border-radius:10px; font-size:11px; margin-left:8px;">대기중</span>
+        </div>
+        <div style="display:flex; gap:6px;">
+          <button style="background:#f3f4f6; border:1px solid #d1d5db; padding:4px 10px; border-radius:4px; font-size:11px; cursor:pointer;">시작</button>
+          <button style="background:#f3f4f6; border:1px solid #d1d5db; padding:4px 10px; border-radius:4px; font-size:11px; cursor:pointer;">설정</button>
+          <button style="background:#fef2f2; border:1px solid #fecaca; padding:4px 10px; border-radius:4px; font-size:11px; cursor:pointer; color:#dc2626;">삭제</button>
+        </div>
+      </div>
+
+      <div style="display:flex; gap:16px; font-size:11px; color:#6b7280; flex-wrap:wrap;">
+        <span>📅 4/1 ~ 4/30</span>
+        <span>💰 20% (최대 2,000원)</span>
+        <span>🏷️ 옵션 5개</span>
+        <span>⏳ 시작 대기중 (18일 후)</span>
+      </div>
+    </div>
+
+    <!-- Completed schedule -->
+    <div style="background:white; border-radius:8px; border:1px solid #e5e7eb; padding:16px; opacity:0.6;">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <div>
+          <span style="font-weight:600; font-size:15px; color:#1f2937;">🥝 키위 할인</span>
+          <span style="background:#f3f4f6; color:#6b7280; padding:2px 8px; border-radius:10px; font-size:11px; margin-left:8px;">완료</span>
+        </div>
+        <span style="font-size:11px; color:#9ca3af;">2/15 ~ 3/10 · 쿠폰 24개 생성</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<style>
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+</style>
+
+<h3 style="margin-top:24px;">Key elements</h3>
+<ul style="font-size:14px; color:#4b5563; line-height:1.8;">
+  <li><strong>Schedule cards</strong> — each schedule is a card with status, config summary, timeline bar</li>
+  <li><strong>Timeline bar</strong> — green (past), blue pulse (current), gray (future)</li>
+  <li><strong>Current coupon info</strong> — shows active coupon ID, period, countdown to next</li>
+  <li><strong>Collapsible history</strong> — past coupons with success/fail/gap markers</li>
+  <li><strong>Status badges</strong> — 실행중 (running), 대기중 (waiting), 완료 (done), 일시정지 (paused)</li>
+</ul>

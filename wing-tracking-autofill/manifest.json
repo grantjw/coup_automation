@@ -1,0 +1,20 @@
+{
+    "manifest_version": 3,
+    "name": "Wing 운송장번호 자동입력",
+    "version": "1.0.0",
+    "description": "CSV/XLSX 드래그앤드롭으로 수취인/연락처 매칭 후 운송장번호 자동 입력 (페이지 자동 이동 지원)",
+    "permissions": ["activeTab", "scripting", "storage"],
+    "host_permissions": ["https://wing.coupang.com/*"],
+    "action": {
+      "default_title": "Wing 운송장번호 자동입력",
+      "default_popup": "popup.html"
+    },
+    "content_scripts": [
+      {
+        "matches": ["https://wing.coupang.com/*"],
+        "js": ["content.js"],
+        "run_at": "document_idle"
+      }
+    ]
+  }
+  

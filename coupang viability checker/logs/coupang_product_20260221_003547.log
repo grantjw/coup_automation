@@ -1,0 +1,10 @@
+2026-02-21 00:35:47,149 [INFO] coupang_product: Starting second-pass scraping for 3 product URLs
+2026-02-21 00:35:47,150 [INFO] coupang_product: Batch 1/1 (3 URLs)
+2026-02-21 00:35:54,774 [INFO] coupang_product:   [1/3] https://www.coupang.com/vp/products/7501306793?itemId=26653604702&vendorItemId=7...
+2026-02-21 00:35:59,767 [DEBUG] coupang_product:     No purchase badge found
+2026-02-21 00:36:02,421 [INFO] coupang_product:   [2/3] https://www.coupang.com/vp/products/9360648801?itemId=27774077095&vendorItemId=9...
+2026-02-21 00:36:07,780 [DEBUG] coupang_product:     No purchase badge found
+2026-02-21 00:36:11,160 [INFO] coupang_product:   [3/3] https://www.coupang.com/vp/products/9368174585?itemId=27801619578&vendorItemId=9...
+2026-02-21 00:36:16,145 [DEBUG] coupang_product:     No purchase badge found
+2026-02-21 00:36:16,484 [INFO] coupang_product: Second pass complete. Processed 3 product URLs
+2026-02-21 00:36:16,484 [INFO] coupang_product:   With purchase badge: 0, Without: 3, Errors: 0

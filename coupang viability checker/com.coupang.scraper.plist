@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.coupang.scraper</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/ab180/Desktop/고효율/coupang viability checker/run_scraper.sh</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/ab180/Desktop/고효율/coupang viability checker</string>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>KeepAlive</key>
+    <false/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/ab180/Desktop/고효율/coupang viability checker/logs/launchagent_stdout.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/ab180/Desktop/고효율/coupang viability checker/logs/launchagent_stderr.log</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/anaconda3/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,20 @@
+2026-02-21 00:27:41,321 [INFO] naver_scraper: Starting Naver DataLab scraping for top 50 keywords
+2026-02-21 00:27:41,737 [INFO] naver_scraper: Navigating to https://datalab.naver.com/shoppingInsight/sCategory.naver
+2026-02-21 00:27:46,756 [INFO] naver_scraper: Navigating category tree: 식품 > 농산물 > 과일
+2026-02-21 00:27:46,992 [INFO] naver_scraper: Opened 1st-level category dropdown
+2026-02-21 00:27:47,941 [INFO] naver_scraper: Selected '식품' (Level 1)
+2026-02-21 00:27:49,023 [INFO] naver_scraper: Opened 2nd-level category dropdown
+2026-02-21 00:27:49,789 [INFO] naver_scraper: Selected '농산물' (Level 2)
+2026-02-21 00:27:51,764 [INFO] naver_scraper: Opened 3rd-level category dropdown
+2026-02-21 00:27:52,400 [INFO] naver_scraper: Selected '과일' (Level 3)
+2026-02-21 00:27:54,895 [INFO] naver_scraper: Clicking '조회하기' button
+2026-02-21 00:27:54,919 [INFO] naver_scraper: Keyword results loaded
+2026-02-21 00:27:57,923 [INFO] naver_scraper: Pagination: 25 pages
+2026-02-21 00:27:57,923 [INFO] naver_scraper: Will scrape 3 pages to get 50 keywords
+2026-02-21 00:27:57,927 [DEBUG] naver_scraper: Page 1: 20 items
+2026-02-21 00:27:58,037 [INFO] naver_scraper: Page 1/3: total keywords so far = 20
+2026-02-21 00:28:00,516 [DEBUG] naver_scraper: Page 2: 20 items
+2026-02-21 00:28:00,609 [INFO] naver_scraper: Page 2/3: total keywords so far = 40
+2026-02-21 00:28:03,014 [DEBUG] naver_scraper: Page 3: 20 items
+2026-02-21 00:28:03,078 [INFO] naver_scraper: Page 3/3: total keywords so far = 50
+2026-02-21 00:28:03,078 [INFO] naver_scraper: Successfully extracted 50 keywords

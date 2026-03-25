@@ -1,0 +1,65 @@
+2026-02-21 00:37:38,532 [INFO] naver_scraper: Starting Naver DataLab scraping for top 500 keywords
+2026-02-21 00:37:39,221 [INFO] naver_scraper: Navigating to https://datalab.naver.com/shoppingInsight/sCategory.naver
+2026-02-21 00:37:43,040 [INFO] naver_scraper: Navigating category tree: 식품 > 농산물 > 과일
+2026-02-21 00:37:43,286 [INFO] naver_scraper: Opened 1st-level category dropdown
+2026-02-21 00:37:43,903 [INFO] naver_scraper: Selected '식품' (Level 1)
+2026-02-21 00:37:45,836 [INFO] naver_scraper: Opened 2nd-level category dropdown
+2026-02-21 00:37:46,402 [INFO] naver_scraper: Selected '농산물' (Level 2)
+2026-02-21 00:37:48,104 [INFO] naver_scraper: Opened 3rd-level category dropdown
+2026-02-21 00:37:49,056 [INFO] naver_scraper: Selected '과일' (Level 3)
+2026-02-21 00:37:52,634 [INFO] naver_scraper: Clicking '조회하기' button
+2026-02-21 00:37:52,654 [INFO] naver_scraper: Keyword results loaded
+2026-02-21 00:37:55,834 [INFO] naver_scraper: Pagination: 25 pages
+2026-02-21 00:37:55,834 [INFO] naver_scraper: Will scrape 25 pages to get 500 keywords
+2026-02-21 00:37:55,838 [DEBUG] naver_scraper: Page 1: 20 items
+2026-02-21 00:37:55,937 [INFO] naver_scraper: Page 1/25: total keywords so far = 20
+2026-02-21 00:37:58,111 [DEBUG] naver_scraper: Page 2: 20 items
+2026-02-21 00:37:58,215 [INFO] naver_scraper: Page 2/25: total keywords so far = 40
+2026-02-21 00:38:00,269 [DEBUG] naver_scraper: Page 3: 20 items
+2026-02-21 00:38:00,367 [INFO] naver_scraper: Page 3/25: total keywords so far = 60
+2026-02-21 00:38:02,319 [DEBUG] naver_scraper: Page 4: 20 items
+2026-02-21 00:38:02,410 [INFO] naver_scraper: Page 4/25: total keywords so far = 80
+2026-02-21 00:38:04,826 [DEBUG] naver_scraper: Page 5: 20 items
+2026-02-21 00:38:04,919 [INFO] naver_scraper: Page 5/25: total keywords so far = 100
+2026-02-21 00:38:07,167 [DEBUG] naver_scraper: Page 6: 20 items
+2026-02-21 00:38:07,267 [INFO] naver_scraper: Page 6/25: total keywords so far = 120
+2026-02-21 00:38:09,537 [DEBUG] naver_scraper: Page 7: 20 items
+2026-02-21 00:38:09,618 [INFO] naver_scraper: Page 7/25: total keywords so far = 140
+2026-02-21 00:38:11,524 [DEBUG] naver_scraper: Page 8: 20 items
+2026-02-21 00:38:11,613 [INFO] naver_scraper: Page 8/25: total keywords so far = 160
+2026-02-21 00:38:14,060 [DEBUG] naver_scraper: Page 9: 20 items
+2026-02-21 00:38:14,157 [INFO] naver_scraper: Page 9/25: total keywords so far = 180
+2026-02-21 00:38:16,824 [DEBUG] naver_scraper: Page 10: 20 items
+2026-02-21 00:38:16,910 [INFO] naver_scraper: Page 10/25: total keywords so far = 200
+2026-02-21 00:38:19,048 [DEBUG] naver_scraper: Page 11: 20 items
+2026-02-21 00:38:19,142 [INFO] naver_scraper: Page 11/25: total keywords so far = 220
+2026-02-21 00:38:21,817 [DEBUG] naver_scraper: Page 12: 20 items
+2026-02-21 00:38:21,904 [INFO] naver_scraper: Page 12/25: total keywords so far = 240
+2026-02-21 00:38:24,457 [DEBUG] naver_scraper: Page 13: 20 items
+2026-02-21 00:38:24,540 [INFO] naver_scraper: Page 13/25: total keywords so far = 260
+2026-02-21 00:38:26,186 [DEBUG] naver_scraper: Page 14: 20 items
+2026-02-21 00:38:26,286 [INFO] naver_scraper: Page 14/25: total keywords so far = 280
+2026-02-21 00:38:29,028 [DEBUG] naver_scraper: Page 15: 20 items
+2026-02-21 00:38:29,122 [INFO] naver_scraper: Page 15/25: total keywords so far = 300
+2026-02-21 00:38:31,211 [DEBUG] naver_scraper: Page 16: 20 items
+2026-02-21 00:38:31,306 [INFO] naver_scraper: Page 16/25: total keywords so far = 320
+2026-02-21 00:38:33,336 [DEBUG] naver_scraper: Page 17: 20 items
+2026-02-21 00:38:33,443 [INFO] naver_scraper: Page 17/25: total keywords so far = 340
+2026-02-21 00:38:35,936 [DEBUG] naver_scraper: Page 18: 20 items
+2026-02-21 00:38:36,020 [INFO] naver_scraper: Page 18/25: total keywords so far = 360
+2026-02-21 00:38:38,694 [DEBUG] naver_scraper: Page 19: 20 items
+2026-02-21 00:38:38,775 [INFO] naver_scraper: Page 19/25: total keywords so far = 380
+2026-02-21 00:38:41,373 [DEBUG] naver_scraper: Page 20: 20 items
+2026-02-21 00:38:41,469 [INFO] naver_scraper: Page 20/25: total keywords so far = 400
+2026-02-21 00:38:43,910 [DEBUG] naver_scraper: Page 21: 20 items
+2026-02-21 00:38:44,002 [INFO] naver_scraper: Page 21/25: total keywords so far = 420
+2026-02-21 00:38:46,134 [DEBUG] naver_scraper: Page 22: 20 items
+2026-02-21 00:38:46,229 [INFO] naver_scraper: Page 22/25: total keywords so far = 440
+2026-02-21 00:38:48,770 [DEBUG] naver_scraper: Page 23: 20 items
+2026-02-21 00:38:48,854 [INFO] naver_scraper: Page 23/25: total keywords so far = 460
+2026-02-21 00:38:50,806 [DEBUG] naver_scraper: Page 24: 20 items
+2026-02-21 00:38:50,888 [INFO] naver_scraper: Page 24/25: total keywords so far = 480
+2026-02-21 00:38:53,091 [DEBUG] naver_scraper: Page 25: 20 items
+2026-02-21 00:38:53,185 [INFO] naver_scraper: Page 25/25: total keywords so far = 500
+2026-02-21 00:38:53,185 [INFO] naver_scraper: Successfully extracted 500 keywords
+2026-02-21 00:38:53,228 [INFO] naver_scraper: Saved 500 keywords to CSV and SQLite

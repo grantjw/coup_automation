@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Wing 운송장번호 자동입력</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 12px; width: 360px; }
+      h1 { font-size: 14px; margin: 0 0 10px; }
+      .drop {
+        border: 2px dashed #bbb;
+        border-radius: 10px;
+        padding: 12px;
+        text-align: center;
+        color: #555;
+        background: #fafafa;
+      }
+      .drop.dragover { border-color: #4a90e2; background: #f3f9ff; color: #1f4e79; }
+      .row { display: flex; gap: 8px; margin-top: 10px; }
+      button {
+        flex: 1;
+        border: 0;
+        border-radius: 10px;
+        padding: 10px;
+        cursor: pointer;
+        font-weight: 600;
+      }
+      button.primary { background: #111; color: #fff; }
+      button.secondary { background: #eee; }
+      label { display: inline-flex; align-items: center; gap: 8px; margin-top: 10px; }
+      input[type="checkbox"] { transform: scale(1.1); }
+      .small { font-size: 12px; color: #666; margin-top: 8px; line-height: 1.35; }
+      .status {
+        margin-top: 10px;
+        font-size: 12px;
+        background: #f5f5f5;
+        border-radius: 10px;
+        padding: 10px;
+        white-space: pre-wrap;
+      }
+      .warn { color: #b00020; }
+      .ok { color: #0b6b0b; }
+    </style>
+  </head>
+  <body>
+    <h1>Wing 운송장번호 자동입력</h1>
+
+    <div id="drop" class="drop">
+      CSV / XLSX 파일을 여기로 드래그 & 드롭<br/>
+      <span class="small">(CSV는 UTF-8 권장, euc-kr도 최대한 시도합니다 · XLSX는 첫 시트를 읽습니다)</span>
+      <input id="file" type="file" accept=".csv,.xlsx,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" style="display:none"/>
+    </div>
+
+    <label>
+      <input id="excludePhone" type="checkbox" />
+      전화번호 매칭 제외 (이름만으로 매칭)
+    </label>
+
+    <label>
+      <input id="autoPaginate" type="checkbox" />
+      페이지 자동 이동(번호 클릭) 사용
+    </label>
+
+    <div class="row">
+      <button id="pick" class="secondary">파일 선택</button>
+      <button id="run" class="primary" disabled>실행</button>
+    </div>
+
+    <div id=”matchInfo” class=”small”>
+      매칭 키: <b>수령인 + 연락처(숫자만)</b><br/>
+      웹의 “수취인/연락처”에서 이름+전화번호를 추출해 운송장번호를 등록합니다.
+      <br/><br/>
+      <b>주의</b>: XLSX에서 “연락처”가 숫자 서식이면 010 등 앞자리가 사라질 수 있어요. 가능하면 <b>텍스트</b>로 저장/입력하세요.
+    </div>
+
+    <div id="status" class="status">대기 중…</div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+2026-02-21 18:40:01,848 [INFO] coupang_product: Resuming: 136 URLs already visited, 7046 remaining
+2026-02-21 18:40:01,848 [INFO] coupang_product: Starting second-pass scraping for 7046 product URLs with 3 parallel browser(s)
+2026-02-21 18:40:01,848 [INFO] coupang_product: [W1] Batch 1/118 (20 URLs)
+2026-02-21 18:40:01,848 [INFO] coupang_product: [W2] Batch 1/118 (20 URLs)
+2026-02-21 18:40:01,849 [INFO] coupang_product: [W3] Batch 1/118 (20 URLs)
+2026-02-21 18:40:08,341 [WARNING] coupang_product: [W1] Homepage blocked (attempt 1/5). Resetting Wi-Fi for new IP...
+2026-02-21 18:40:08,514 [INFO] coupang_product: Resetting Wi-Fi to obtain a new IP address...
+2026-02-21 18:40:11,002 [ERROR] coupang_product: Worker 3 failed: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=145.0.7632.76)
+Stacktrace:
+0   undetected_chromedriver             0x00000001028413d8 undetected_chromedriver + 6730712
+1   undetected_chromedriver             0x0000000102838c0a undetected_chromedriver + 6695946
+2   undetected_chromedriver             0x0000000102244cf5 undetected_chromedriver + 453877
+3   undetected_chromedriver             0x000000010223b990 undetected_chromedriver + 416144
+4   undetected_chromedriver             0x000000010222c3df undetected_chromedriver + 353247
+5   undetected_chromedriver             0x000000010222e245 undetected_chromedriver + 361029
+6   undetected_chromedriver             0x000000010222c8c7 undetected_chromedriver + 354503
+7   undetected_chromedriver             0x000000010222c17c undetected_chromedriver + 352636
+8   undetected_chromedriver             0x000000010222be5d undetected_chromedriver + 351837
+9   undetected_chromedriver             0x0000000102229c29 undetected_chromedriver + 343081
+10  undetected_chromedriver             0x000000010222a440 undetected_chromedriver + 345152
+11  undetected_chromedriver             0x00000001022484ad undetected_chromedriver + 468141
+12  undetected_chromedriver             0x00000001022e366b undetected_chromedriver + 1103467
+13  undetected_chromedriver             0x00000001022e296a undetected_chromedriver + 1100138
+14  undetected_chromedriver             0x000000010228b774 undetected_chromedriver + 743284
+15  undetected_chromedriver             0x000000010228c521 undetected_chromedriver + 746785
+16  undetected_chromedriver             0x00000001027fa4a1 undetected_chromedriver + 6440097
+17  undetected_chromedriver             0x00000001027fe87a undetected_chromedriver + 6457466
+18  undetected_chromedriver             0x00000001027da159 undetected_chromedriver + 6308185
+19  undetected_chromedriver             0x00000001027ff2d8 undetected_chromedriver + 6460120
+20  undetected_chromedriver             0x00000001027c8ac0 undetected_chromedriver + 6236864
+21  undetected_chromedriver             0x00000001028254b8 undetected_chromedriver + 6616248
+22  undetected_chromedriver             0x0000000102825672 undetected_chromedriver + 6616690
+23  undetected_chromedriver             0x0000000102838816 undetected_chromedriver + 6694934
+24  libsystem_pthread.dylib             0x00007ff81661adf1 _pthread_start + 99
+25  libsystem_pthread.dylib             0x00007ff816616857 thread_start + 15
+
+2026-02-21 18:40:11,215 [WARNING] coupang_product: [W2] Homepage blocked (attempt 1/5). Resetting Wi-Fi for new IP...
+2026-02-21 18:40:11,371 [INFO] coupang_product: Resetting Wi-Fi to obtain a new IP address...
+2026-02-21 18:40:26,844 [INFO] coupang_product: Wi-Fi reset complete — new IP should be assigned.
+2026-02-21 18:40:29,500 [INFO] coupang_product: Wi-Fi reset complete — new IP should be assigned.
+2026-02-21 18:40:33,374 [WARNING] coupang_product: [W1] Homepage blocked (attempt 2/5). Resetting Wi-Fi for new IP...
+2026-02-21 18:40:33,541 [INFO] coupang_product: Resetting Wi-Fi to obtain a new IP address...
+2026-02-21 18:40:36,377 [WARNING] coupang_product: [W2] Homepage blocked (attempt 2/5). Resetting Wi-Fi for new IP...
+2026-02-21 18:40:36,551 [INFO] coupang_product: Resetting Wi-Fi to obtain a new IP address...
+2026-02-21 18:40:51,843 [INFO] coupang_product: Wi-Fi reset complete — new IP should be assigned.
+2026-02-21 18:40:54,693 [INFO] coupang_product: Wi-Fi reset complete — new IP should be assigned.

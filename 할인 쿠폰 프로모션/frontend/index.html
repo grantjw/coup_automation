@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>쿠폰 자동 갱신</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <div class="max-w-3xl mx-auto py-8 px-4">
+
+        <!-- Header -->
+        <div class="text-center mb-6">
+            <h1 class="text-2xl font-bold text-gray-800">쿠폰 자동 갱신</h1>
+            <p class="text-gray-500 mt-1">쿠팡 Open API 기반 할인쿠폰 자동화</p>
+        </div>
+
+        <!-- API Status -->
+        <div id="api-status" class="mb-4 px-4 py-3 rounded-lg text-sm cursor-pointer" onclick="toggleSettings()"></div>
+
+        <!-- Settings Panel -->
+        <div id="settings-panel" class="hidden mb-6 bg-white rounded-lg shadow p-6">
+            <div class="flex items-center justify-between mb-4">
+                <h2 class="text-lg font-semibold text-gray-700">API 설정 (.env)</h2>
+                <button onclick="toggleSettings()" class="text-gray-400 hover:text-gray-600 text-xl">&times;</button>
+            </div>
+            <div class="space-y-3">
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-1">Access Key</label>
+                    <input type="text" id="env_access_key" class="input-field font-mono text-sm" placeholder="36957dce-...">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-1">Secret Key</label>
+                    <div class="flex gap-2">
+                        <input type="password" id="env_secret_key" class="input-field font-mono text-sm flex-1" placeholder="fb128be7...">
+                        <button onclick="toggleSecretVisibility()" class="px-3 py-1 text-sm bg-gray-100 hover:bg-gray-200 rounded-md" id="btn-toggle-secret">보기</button>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-600 mb-1">Vendor ID (업체코드)</label>
+                        <input type="text" id="env_vendor_id" class="input-field font-mono text-sm" placeholder="A01594735">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-600 mb-1">Contract ID (계약번호)</label>
+                        <input type="text" id="env_contract_id" class="input-field font-mono text-sm" placeholder="15">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-1">User ID (쿠팡 사용자 ID)</label>
+                    <input type="text" id="env_user_id" class="input-field font-mono text-sm" placeholder="grantjkw">
+                </div>
+            </div>
+            <div class="flex gap-3 mt-4">
+                <button id="btn-save-settings" onclick="saveSettings()" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition">저장</button>
+                <span id="settings-status" class="text-sm text-gray-400 self-center"></span>
+            </div>
+        </div>
+
+        <!-- Tab Navigation -->
+        <div class="flex border-b border-gray-200 mb-6">
+            <button id="tab-scheduler" onclick="switchTab('scheduler')" class="tab-btn tab-active">스케줄</button>
+            <button id="tab-manual" onclick="switchTab('manual')" class="tab-btn">수동 실행</button>
+        </div>
+
+        <!-- ==================== SCHEDULER TAB ==================== -->
+        <div id="panel-scheduler">
+
+            <!-- Top bar -->
+            <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-2">
+                    <span class="text-lg font-bold text-gray-800">스케줄 관리</span>
+                    <span id="active-count" class="bg-green-100 text-green-700 px-2 py-0.5 rounded-full text-xs font-medium"></span>
+                </div>
+                <button onclick="showNewScheduleForm()" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition text-sm">+ 새 스케줄</button>
+            </div>
+
+            <!-- New Schedule Form (hidden) -->
+            <div id="new-schedule-form" class="hidden bg-white rounded-lg shadow p-6 mb-6">
+                <div class="flex items-center justify-between mb-4">
+                    <h3 class="text-lg font-semibold text-gray-700" id="schedule-form-title">새 스케줄 만들기</h3>
+                    <button onclick="hideScheduleForm()" class="text-gray-400 hover:text-gray-600 text-xl">&times;</button>
+                </div>
+
+                <input type="hidden" id="edit-schedule-id" value="">
+
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-600 mb-1">스케줄 이름</label>
+                        <input type="text" id="sched_name" class="input-field" placeholder="수박 특가 할인">
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-600 mb-1">시작일</label>
+                            <input type="datetime-local" id="sched_start" class="input-field">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-600 mb-1">종료일</label>
+                            <input type="datetime-local" id="sched_end" class="input-field">
+                        </div>
+                    </div>
+
+                    <div id="sched-preview" class="bg-blue-50 rounded-lg px-3 py-2 text-sm text-blue-700"></div>
+
+                    <hr class="border-gray-200">
+                    <div class="text-xs font-semibold text-gray-500 mb-2">쿠폰 설정 (모든 쿠폰에 동일 적용)</div>
+
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs text-gray-500 mb-1">쿠폰 제목</label>
+                            <input type="text" id="sched_title" class="input-field text-sm" value="행사기념 할인 쿠폰">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-gray-500 mb-1">브랜드명 (정책 제목)</label>
+                            <input type="text" id="sched_brand" class="input-field text-sm" value="10번째 완판">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-gray-500 mb-1">할인 방식</label>
+                            <select id="sched_discount_type" class="input-field text-sm">
+                                <option value="정률">정률 (%)</option>
+                                <option value="정액">정액 (원)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs text-gray-500 mb-1">할인율 (%)</label>
+                            <input type="number" id="sched_discount_percent" class="input-field text-sm" value="30">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-gray-500 mb-1">최대 할인금액 (원)</label>
+                            <input type="number" id="sched_max_discount" class="input-field text-sm" value="3000">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-gray-500 mb-1">이상 구매금액 (원)</label>
+                            <input type="number" id="sched_min_purchase" class="input-field text-sm" value="5000">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-gray-500 mb-1">최대 발급 (1인/1일)</label>
+                            <input type="number" id="sched_max_issue" class="input-field text-sm" value="100">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-gray-500 mb-1">Contract ID</label>
+                            <input type="text" id="sched_contract_id" class="input-field text-sm" placeholder="자동 로드">
+                        </div>
+                    </div>
+
+                    <hr class="border-gray-200">
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-600 mb-1">옵션 ID (vendorItemId)</label>
+                        <textarea id="sched_option_ids" class="input-field h-16 resize-y font-mono text-sm" placeholder="94849934747, 94849934749, 94911012750"></textarea>
+                        <div class="text-xs text-gray-400 mt-1">쉼표로 구분 - 스케줄 실행 중에도 변경 가능</div>
+                    </div>
+
+                    <div class="flex gap-2 justify-end">
+                        <button onclick="hideScheduleForm()" class="px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded-lg text-sm">취소</button>
+                        <button onclick="submitSchedule()" id="btn-submit-schedule" class="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-sm">스케줄 생성</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Schedule Cards -->
+            <div id="schedule-cards" class="space-y-3">
+                <p class="text-gray-400 text-sm">로딩 중...</p>
+            </div>
+        </div>
+
+        <!-- ==================== MANUAL TAB ==================== -->
+        <div id="panel-manual" class="hidden">
+
+            <!-- Gap Warning -->
+            <div id="gap-warning" class="hidden mb-4 bg-red-50 border border-red-300 text-red-800 px-4 py-3 rounded-lg">
+                <span class="font-medium" id="gap-warning-text"></span>
+            </div>
+
+            <!-- Coupon Settings -->
+            <div class="bg-white rounded-lg shadow p-6 mb-6">
+                <h2 class="text-lg font-semibold text-gray-700 mb-4">쿠폰 설정</h2>
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-600 mb-1">쿠폰 종류</label>
+                        <select id="coupon_type" class="input-field">
+                            <option value="다운로드쿠폰">다운로드쿠폰</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-600 mb-1">할인 방식</label>
+                        <select id="discount_type" class="input-field">
+                            <option value="정률">정률 (%)</option>
+                            <option value="정액">정액 (원)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-600 mb-1">브랜드명 (정책 제목)</label>
+                        <input type="text" id="brand_name" class="input-field" placeholder="10번째 완판">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-600 mb-1">행사명 (쿠폰 제목)</label>
+                        <input type="text" id="event_name" class="input-field" placeholder="행사기념 할인 쿠폰">
+                    </div>
+                    <div class="col-span-2">
+                        <label class="block text-sm font-medium text-gray-600 mb-1">Contract ID</label>
+                        <input type="text" id="contract_id" class="input-field" placeholder="설정에서 자동 로드 또는 직접 입력">
+                    </div>
+                </div>
+
+                <div class="mt-4 pt-4 border-t border-gray-100">
+                    <h3 class="text-sm font-semibold text-gray-600 mb-3">유효기간</h3>
+                    <div id="timing-info" class="mb-3 text-sm text-gray-500">
+                        <span id="last-coupon-info"></span>
+                    </div>
+                    <div class="grid grid-cols-3 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-600 mb-1">시작 일시</label>
+                            <input type="datetime-local" id="valid_from" class="input-field">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-600 mb-1">종료 일시</label>
+                            <input type="datetime-local" id="valid_to" class="input-field">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-600 mb-1">지속 시간</label>
+                            <div class="flex items-center gap-2">
+                                <input type="number" id="duration_hours" class="input-field" value="24" min="1" max="168">
+                                <span class="text-sm text-gray-500">시간</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="split-preview" class="mt-3 px-3 py-2 bg-blue-50 rounded-lg"></div>
+
+                <div class="mt-4 pt-4 border-t border-gray-100">
+                    <h3 class="text-sm font-semibold text-gray-600 mb-3">할인 조건</h3>
+                    <div class="grid grid-cols-3 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-600 mb-1">이상 구매금액 (원)</label>
+                            <input type="number" id="min_purchase" class="input-field" value="5000">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-600 mb-1">할인율 (%)</label>
+                            <input type="number" id="discount_percent" class="input-field" value="30">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-600 mb-1">최대 할인금액 (원)</label>
+                            <input type="number" id="max_discount" class="input-field" value="3000">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-4 pt-4 border-t border-gray-100">
+                    <div class="w-1/3">
+                        <label class="block text-sm font-medium text-gray-600 mb-1">최대 발급 (1인/1일)</label>
+                        <input type="number" id="max_issue" class="input-field" value="100">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Option IDs -->
+            <div class="bg-white rounded-lg shadow p-6 mb-6">
+                <h2 class="text-lg font-semibold text-gray-700 mb-4">옵션 ID (vendorItemId)</h2>
+                <div>
+                    <label class="block text-sm font-medium text-gray-600 mb-1">옵션 ID 입력 (쉼표로 구분)</label>
+                    <textarea id="option_ids" class="input-field h-20 resize-y" placeholder="12345678, 87654321, ..."></textarea>
+                </div>
+                <div class="flex gap-3 mt-3">
+                    <label class="cursor-pointer px-3 py-1.5 text-sm bg-gray-100 hover:bg-gray-200 text-gray-700 rounded-md transition">
+                        CSV 가져오기
+                        <input type="file" id="csv-upload" accept=".csv" class="hidden">
+                    </label>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-sm font-semibold text-gray-600 mb-2">이전 사용 기록</h3>
+                    <div id="option-history" class="max-h-48 overflow-y-auto space-y-1">
+                        <p class="text-sm text-gray-400">기록 없음</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="bg-white rounded-lg shadow p-6 mb-6">
+                <div class="flex gap-3">
+                    <button id="btn-run" class="flex-1 bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-6 rounded-lg transition text-lg">쿠폰 갱신 실행</button>
+                </div>
+                <div id="log-container" class="mt-4 hidden">
+                    <h3 class="text-sm font-semibold text-gray-600 mb-2">실행 로그</h3>
+                    <div id="log-output" class="bg-gray-900 text-green-400 font-mono text-sm p-4 rounded-lg max-h-64 overflow-y-auto"></div>
+                </div>
+            </div>
+
+            <!-- Active Coupons -->
+            <div class="bg-white rounded-lg shadow p-6 mb-6">
+                <div class="flex items-center justify-between mb-4">
+                    <h2 class="text-lg font-semibold text-gray-700">활성 쿠폰 목록</h2>
+                    <button id="btn-refresh-coupons" class="px-3 py-1.5 text-sm bg-gray-100 hover:bg-gray-200 text-gray-700 rounded-md transition">새로고침</button>
+                </div>
+                <div id="active-coupons" class="text-sm text-gray-500">
+                    <p>로딩 중...</p>
+                </div>
+            </div>
+
+            <!-- History -->
+            <div class="bg-white rounded-lg shadow p-6">
+                <h2 class="text-lg font-semibold text-gray-700 mb-4">실행 이력</h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead>
+                            <tr class="text-left text-gray-500 border-b">
+                                <th class="pb-2 pr-3">#</th>
+                                <th class="pb-2 pr-3">실행 일시</th>
+                                <th class="pb-2 pr-3">상태</th>
+                                <th class="pb-2 pr-3">유효기간</th>
+                                <th class="pb-2">옵션 ID</th>
+                            </tr>
+                        </thead>
+                        <tbody id="history-table">
+                            <tr><td colspan="5" class="text-gray-400 py-4">이력 없음</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="/app.js?v=3"></script>
+</body>
+</html>

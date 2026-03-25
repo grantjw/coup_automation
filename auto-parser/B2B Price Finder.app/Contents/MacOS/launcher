@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# B2B Price Finder — opens Terminal and runs the start script
+ROOT_DIR="$(cd "$(dirname "$0")/../../.." && pwd)"
+osascript -e "tell application \"Terminal\"
+  activate
+  do script \"cd '$ROOT_DIR' && bash start.command\"
+end tell"

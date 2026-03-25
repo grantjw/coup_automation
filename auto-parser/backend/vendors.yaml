@@ -1,0 +1,175 @@
+version: 1
+vendors:
+- vendor_id: v1
+  vendor_name: 1. 마니팜
+  source_url: https://docs.google.com/spreadsheets/d/13HmQKuZ5BHm8Dhnax4ZYRKvGwNllfrP-hqKqLvIvdg4/edit?gid=1960397717#gid=1960397717
+  access_mode: public_csv
+  sheet_id: 13HmQKuZ5BHm8Dhnax4ZYRKvGwNllfrP-hqKqLvIvdg4
+  gids:
+  - 1960397717
+  all_tabs: true
+- vendor_id: v2
+  vendor_name: 업푸르트
+  source_url: https://docs.google.com/spreadsheets/d/14DLy78orKYHYlmQOuO7Efg2OL-yvwjgo4bOpacw5vZ4/edit?usp=sharing
+  access_mode: public_csv
+  sheet_id: 14DLy78orKYHYlmQOuO7Efg2OL-yvwjgo4bOpacw5vZ4
+  gids:
+  - 0
+  all_tabs: true
+- vendor_id: v3
+  vendor_name: 트리프롯
+  source_url: https://docs.google.com/spreadsheets/d/13S3U2jRdu1nTdTygEM6m9nmA7NyD-7DN/edit?gid=1392357560#gid=1392357560
+  access_mode: public_csv
+  sheet_id: 13S3U2jRdu1nTdTygEM6m9nmA7NyD-7DN
+  gids:
+  - 1392357560
+  all_tabs: true
+- vendor_id: v4
+  vendor_name: 4. 농부를 찾아서
+  source_url: https://docs.google.com/spreadsheets/d/1cZIWLsJ5agkMFyaKb4RiKz4H0srSJ3G-s6fpdDXUcUU/edit?gid=129404876#gid=129404876
+  access_mode: public_csv
+  sheet_id: 1cZIWLsJ5agkMFyaKb4RiKz4H0srSJ3G-s6fpdDXUcUU
+  gids:
+  - 129404876
+  all_tabs: true
+- vendor_id: v5
+  vendor_name: 5. 과일방앗간
+  source_url: https://docs.google.com/spreadsheets/d/12DRyEtQAHsDBBjvryab7IJXAsTgYdOCO7GqtHioipbQ/edit?gid=114441704#gid=114441704
+  access_mode: public_csv
+  sheet_id: 12DRyEtQAHsDBBjvryab7IJXAsTgYdOCO7GqtHioipbQ
+  gids:
+  - 114441704
+  all_tabs: true
+- vendor_id: v6
+  vendor_name: 6. 최고집
+  source_url: https://docs.google.com/spreadsheets/d/e/2PACX-1vSDGfRwFWG1G1HNcMP18zF2UkXpf2S_3ZkYe3LnSd33CcOwXUjG2uqjRfoKNInCCNef54yKZlko2caQ/pubhtml
+  access_mode: pubhtml
+  all_tabs: true
+- vendor_id: v7
+  vendor_name: 7. 팜허브
+  source_url: https://docs.google.com/spreadsheets/d/1C9DKtSqNIRhiEhMzF8l03pUqzfapLTXvGAOUuhrtlhQ/edit?gid=1938879029#gid=1938879029
+  access_mode: public_csv
+  sheet_id: 1C9DKtSqNIRhiEhMzF8l03pUqzfapLTXvGAOUuhrtlhQ
+  gids:
+  - 1938879029
+  all_tabs: true
+- vendor_id: v8
+  vendor_name: 8. 캄므
+  source_url: https://ehrtnfl20002.adminplus.co.kr/partner/login.html
+  access_mode: web_download
+  all_tabs: true
+  hints:
+    login_url: https://ehrtnfl20002.adminplus.co.kr/partner/login.html
+    login_id_selector: '#memid'
+    login_pw_selector: '#admpwd'
+    login_submit_selector: button
+    product_list_url: https://ehrtnfl20002.adminplus.co.kr/partner/?mod=product&actpage=prt.list.ehrtnfl20002
+    download_button_selector: input[value*='엑셀 다운로드']
+    login_id: grantjw
+    login_pw: Gr95an02?
+- vendor_id: v9
+  vendor_name: 팡이그룹
+  source_url: https://docs.google.com/spreadsheets/d/1kIXcl9MEBsdWndSqo0isHr6veue1kel2rzhxV1ljDwM/edit?gid=249628589#gid=249628589
+  access_mode: public_csv
+  sheet_id: 1kIXcl9MEBsdWndSqo0isHr6veue1kel2rzhxV1ljDwM
+  gids:
+  - 249628589
+  all_tabs: true
+- vendor_id: v10
+  vendor_name: 10. 오렌지씨
+  source_url: https://docs.google.com/spreadsheets/d/17Um1tn13K180ZzRtL1IPhPBsO3ZDXmVG6xMyCpsPKwY/edit?gid=45098657#gid=45098657
+  access_mode: public_csv
+  sheet_id: 17Um1tn13K180ZzRtL1IPhPBsO3ZDXmVG6xMyCpsPKwY
+  gids:
+  - 45098657
+  all_tabs: true
+- vendor_id: v11
+  vendor_name: 11. 늘푸른우리
+  source_url: https://hwanggs3.adminplus.co.kr/partner/login.html
+  access_mode: web_download
+  all_tabs: true
+  hints:
+    login_url: https://hwanggs3.adminplus.co.kr/partner/login.html
+    login_id_selector: '#memid'
+    login_pw_selector: '#admpwd'
+    login_submit_selector: button
+    product_list_url: https://hwanggs3.adminplus.co.kr/partner/?mod=product&actpage=prt.list.hwanggs3
+    download_button_selector: input[value*='엑셀 다운로드']
+    login_id: grantjkw
+    login_pw: Gr95an02?
+- vendor_id: v12
+  vendor_name: 12. 팜허브
+  source_url: https://docs.google.com/spreadsheets/d/1xvKI8sjAKPNZepSSTfHJKzQ8tbitBkHKHHxp-1XfMXU/htmlview#gid=737530195
+  access_mode: public_csv
+  sheet_id: 1xvKI8sjAKPNZepSSTfHJKzQ8tbitBkHKHHxp-1XfMXU
+  gids:
+  - 737530195
+  all_tabs: true
+- vendor_id: v13
+  vendor_name: 제주담아
+  source_url: https://docs.google.com/spreadsheets/d/1kUUBwFWWVpT3pFEdqmc-UtfuYJq44CuP8IS7dn9vTZQ/edit?gid=1481339637#gid=1481339637
+  access_mode: public_csv
+  sheet_id: 1kUUBwFWWVpT3pFEdqmc-UtfuYJq44CuP8IS7dn9vTZQ
+  gids:
+  - 1481339637
+  all_tabs: true
+- vendor_id: v14
+  vendor_name: 덤덤몰
+  source_url: https://docs.google.com/spreadsheets/d/1pKUw9RV4L_kK4i6vcmJmgvzYmr7xK-7eQav-zlezZ5U/edit?gid=660268749#gid=660268749
+  access_mode: public_csv
+  sheet_id: 1pKUw9RV4L_kK4i6vcmJmgvzYmr7xK-7eQav-zlezZ5U
+  gids:
+  - 660268749
+  all_tabs: true
+- vendor_id: v15
+  vendor_name: 20. 성공푸드
+  source_url: https://docs.google.com/spreadsheets/d/1aRW86p7PIl9wdFoMhPmMWjfxJ2zA74_9nRbgR9j59Rs/edit?gid=2007524934#gid=2007524934
+  access_mode: public_csv
+  sheet_id: 1aRW86p7PIl9wdFoMhPmMWjfxJ2zA74_9nRbgR9j59Rs
+  gids:
+  - 2007524934
+  all_tabs: true
+- vendor_id: v16
+  vendor_name: 21. 제철도매
+  source_url: https://docs.google.com/spreadsheets/d/1HDOTwmWXBhigYMTYeYap6XSlOxyt9D4Yt8xgVXFfNCM/edit?gid=0#gid=0
+  access_mode: public_csv
+  sheet_id: 1HDOTwmWXBhigYMTYeYap6XSlOxyt9D4Yt8xgVXFfNCM
+  gids:
+  - 0
+  all_tabs: true
+- vendor_id: v17
+  vendor_name: 22. 하루팜
+  source_url: https://docs.google.com/spreadsheets/d/18tbzUoRTNLa6KkJXUIcNnX2HVhpDxNNSnhdXpsodw1M/edit?gid=0#gid=0
+  access_mode: public_csv
+  sheet_id: 18tbzUoRTNLa6KkJXUIcNnX2HVhpDxNNSnhdXpsodw1M
+  gids:
+  - 0
+  all_tabs: true
+- vendor_id: v18
+  vendor_name: 신선마켓
+  source_url: https://docs.google.com/spreadsheets/d/1MlASbp0pmevURtHOe-j_LQpIdJuWLKQZfCoHtUOIvQE/edit?gid=1795645444#gid=1795645444
+  access_mode: public_csv
+  sheet_id: 1MlASbp0pmevURtHOe-j_LQpIdJuWLKQZfCoHtUOIvQE
+  gids:
+  - 1795645444
+  all_tabs: true
+- vendor_id: v19
+  vendor_name: 23. 대봉
+  source_url: https://www.daebong.net/product
+  access_mode: web_download
+  all_tabs: true
+  hints:
+    login_method: google_oauth
+    login_url: https://www.daebong.net/signin
+    google_login_button_selector: 'text=google 계정으로 로그인'
+    product_list_url: https://www.daebong.net/product
+    download_button_selector: 'text=전체 데이터 엑셀 다운로드'
+    signin_path: /signin
+- vendor_id: v20
+  vendor_name: 버니즈농장
+  source_url: https://docs.google.com/spreadsheets/d/1IlHvMxTIJaOdolePc2xtHBxt_czcqj9KVaK_V_xt2KY/edit?gid=65660494#gid=65660494
+  access_mode: public_csv
+  sheet_id: 1IlHvMxTIJaOdolePc2xtHBxt_czcqj9KVaK_V_xt2KY
+  gids:
+  - 65660494
+  all_tabs: true

@@ -1,0 +1,13 @@
+2026-02-21 00:38:53,230 [INFO] coupang_search: Starting Coupang first-pass scraping for 3 keywords
+2026-02-21 00:38:56,494 [INFO] coupang_search: Visiting Coupang homepage to establish session...
+2026-02-21 00:39:02,333 [INFO] coupang_search: Homepage loaded: 로켓배송으로 빠르게, 로켓와우 멤버십으로 할인과 무료 반품까지 | 쿠팡
+2026-02-21 00:39:02,333 [INFO] coupang_search: [1/3] Searching: '레드향' (Naver rank #1)
+2026-02-21 00:39:08,868 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 00:39:09,854 [INFO] coupang_search:   Found 36 products for '레드향'
+2026-02-21 00:39:16,552 [INFO] coupang_search: [2/3] Searching: '사과' (Naver rank #2)
+2026-02-21 00:39:21,690 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 00:39:22,757 [INFO] coupang_search:   Found 36 products for '사과'
+2026-02-21 00:39:28,602 [INFO] coupang_search: [3/3] Searching: '귤10kg' (Naver rank #3)
+2026-02-21 00:39:32,835 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 00:39:33,811 [INFO] coupang_search:   Found 36 products for '귤10kg'
+2026-02-21 00:39:34,111 [INFO] coupang_search: First pass complete. Total products scraped: 108

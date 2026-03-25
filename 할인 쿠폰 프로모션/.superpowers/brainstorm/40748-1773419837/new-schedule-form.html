@@ -1,0 +1,89 @@
+<h2>New Schedule Form</h2>
+<p class="subtitle">Creating a new schedule — reuses existing coupon config fields</p>
+
+<div class="mockup">
+  <div class="mockup-header">새 스케줄 만들기</div>
+  <div class="mockup-body" style="background:#f9fafb; padding:20px; font-family:system-ui,-apple-system,sans-serif; font-size:13px;">
+
+    <!-- Schedule name -->
+    <div style="margin-bottom:16px;">
+      <label style="display:block; font-size:12px; font-weight:600; color:#374151; margin-bottom:4px;">스케줄 이름</label>
+      <input type="text" value="수박 특가 할인" style="width:100%; padding:8px 12px; border:1px solid #d1d5db; border-radius:6px; font-size:13px; box-sizing:border-box;">
+    </div>
+
+    <!-- Date range -->
+    <div style="display:flex; gap:12px; margin-bottom:16px;">
+      <div style="flex:1;">
+        <label style="display:block; font-size:12px; font-weight:600; color:#374151; margin-bottom:4px;">시작일</label>
+        <input type="text" value="2026-03-14 00:00" style="width:100%; padding:8px 12px; border:1px solid #d1d5db; border-radius:6px; font-size:13px; box-sizing:border-box;">
+      </div>
+      <div style="flex:1;">
+        <label style="display:block; font-size:12px; font-weight:600; color:#374151; margin-bottom:4px;">종료일</label>
+        <input type="text" value="2026-05-07 00:00" style="width:100%; padding:8px 12px; border:1px solid #d1d5db; border-radius:6px; font-size:13px; box-sizing:border-box;">
+      </div>
+    </div>
+
+    <!-- Preview -->
+    <div style="background:#eff6ff; border-radius:6px; padding:10px 12px; margin-bottom:16px; font-size:12px; color:#1e40af;">
+      📅 총 <strong>54일</strong> · 쿠폰 약 <strong>54개</strong> 자동 생성 예정 (각 최대 24시간)
+    </div>
+
+    <hr style="border:none; border-top:1px solid #e5e7eb; margin:16px 0;">
+
+    <!-- Coupon config (same as existing) -->
+    <div style="font-size:12px; font-weight:600; color:#6b7280; margin-bottom:12px;">쿠폰 설정 (모든 쿠폰에 동일 적용)</div>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px;">
+      <div>
+        <label style="display:block; font-size:11px; color:#6b7280; margin-bottom:3px;">쿠폰 제목</label>
+        <input type="text" value="행사기념 할인 쿠폰" style="width:100%; padding:6px 10px; border:1px solid #d1d5db; border-radius:4px; font-size:12px; box-sizing:border-box;">
+      </div>
+      <div>
+        <label style="display:block; font-size:11px; color:#6b7280; margin-bottom:3px;">브랜드명 (정책 제목)</label>
+        <input type="text" value="10번째 완판" style="width:100%; padding:6px 10px; border:1px solid #d1d5db; border-radius:4px; font-size:12px; box-sizing:border-box;">
+      </div>
+      <div>
+        <label style="display:block; font-size:11px; color:#6b7280; margin-bottom:3px;">할인 방식</label>
+        <select style="width:100%; padding:6px 10px; border:1px solid #d1d5db; border-radius:4px; font-size:12px; box-sizing:border-box;">
+          <option selected>정률 (30%)</option>
+        </select>
+      </div>
+      <div>
+        <label style="display:block; font-size:11px; color:#6b7280; margin-bottom:3px;">최대 할인금액</label>
+        <input type="text" value="3,000원" style="width:100%; padding:6px 10px; border:1px solid #d1d5db; border-radius:4px; font-size:12px; box-sizing:border-box;">
+      </div>
+      <div>
+        <label style="display:block; font-size:11px; color:#6b7280; margin-bottom:3px;">이상 구매금액</label>
+        <input type="text" value="5,000원" style="width:100%; padding:6px 10px; border:1px solid #d1d5db; border-radius:4px; font-size:12px; box-sizing:border-box;">
+      </div>
+      <div>
+        <label style="display:block; font-size:11px; color:#6b7280; margin-bottom:3px;">최대 발급 (1인/1일)</label>
+        <input type="text" value="100" style="width:100%; padding:6px 10px; border:1px solid #d1d5db; border-radius:4px; font-size:12px; box-sizing:border-box;">
+      </div>
+    </div>
+
+    <hr style="border:none; border-top:1px solid #e5e7eb; margin:16px 0;">
+
+    <!-- Option IDs -->
+    <div style="margin-bottom:16px;">
+      <label style="display:block; font-size:12px; font-weight:600; color:#374151; margin-bottom:4px;">옵션 ID (vendorItemId)</label>
+      <textarea style="width:100%; padding:8px 12px; border:1px solid #d1d5db; border-radius:6px; font-size:12px; font-family:monospace; height:60px; box-sizing:border-box; resize:vertical;">94849934747, 94849934749, 94911012750</textarea>
+      <div style="font-size:11px; color:#9ca3af; margin-top:4px;">쉼표로 구분 · 스케줄 실행 중에도 변경 가능</div>
+    </div>
+
+    <!-- Buttons -->
+    <div style="display:flex; gap:8px; justify-content:flex-end;">
+      <button style="background:#f3f4f6; border:1px solid #d1d5db; padding:8px 20px; border-radius:6px; font-size:13px; cursor:pointer;">취소</button>
+      <button style="background:#2563eb; color:white; border:none; padding:8px 20px; border-radius:6px; font-size:13px; cursor:pointer;">스케줄 생성</button>
+    </div>
+
+  </div>
+</div>
+
+<h3 style="margin-top:24px;">Design notes</h3>
+<ul style="font-size:14px; color:#4b5563; line-height:1.8;">
+  <li><strong>Same config fields</strong> as the existing coupon form — no new concepts to learn</li>
+  <li><strong>Preview bar</strong> shows how many coupons will be created</li>
+  <li><strong>Option IDs editable anytime</strong> — changes apply to the next coupon creation onwards</li>
+  <li><strong>"설정" button</strong> on existing schedule cards opens this same form pre-filled for editing</li>
+</ul>

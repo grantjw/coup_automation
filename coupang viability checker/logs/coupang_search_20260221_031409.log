@@ -1,0 +1,5 @@
+2026-02-21 03:14:09,182 [INFO] coupang_search: Starting Coupang first-pass scraping for 250 keywords with 1 parallel browser(s)
+2026-02-21 03:14:11,791 [INFO] coupang_search: [W1] Visiting Coupang homepage...
+2026-02-21 03:14:15,420 [ERROR] coupang_search: [W1] Coupang homepage blocked.
+2026-02-21 03:14:15,579 [INFO] coupang_search: Worker 1 finished with 0 products
+2026-02-21 03:14:15,579 [INFO] coupang_search: First pass complete. Total products scraped: 0

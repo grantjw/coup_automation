@@ -1,0 +1,80 @@
+<h2>B2B Price Monitor — Architecture</h2>
+<p class="subtitle">Single FastAPI process with background checker, managed by macOS LaunchAgent</p>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">System Architecture</div>
+    <div class="mockup-body" style="padding: 24px; font-family: monospace; font-size: 13px; line-height: 1.8;">
+      <div style="display: flex; gap: 32px; align-items: flex-start;">
+
+        <!-- LaunchAgent -->
+        <div style="background: #1a1a2e; border: 2px solid #e94560; border-radius: 12px; padding: 16px; min-width: 160px; text-align: center;">
+          <div style="color: #e94560; font-weight: bold; margin-bottom: 8px;">macOS LaunchAgent</div>
+          <div style="color: #888; font-size: 11px;">com.b2b.pricemonitor.plist</div>
+          <div style="color: #888; font-size: 11px; margin-top: 4px;">KeepAlive = true</div>
+          <div style="color: #888; font-size: 11px;">RunAtLoad = true</div>
+        </div>
+
+        <div style="color: #666; align-self: center; font-size: 24px;">→</div>
+
+        <!-- Main Process -->
+        <div style="background: #1a1a2e; border: 2px solid #4ecdc4; border-radius: 12px; padding: 16px; flex: 1;">
+          <div style="color: #4ecdc4; font-weight: bold; margin-bottom: 12px; font-size: 15px;">FastAPI Server (port 8099)</div>
+
+          <div style="display: flex; gap: 16px;">
+            <!-- Web UI -->
+            <div style="background: #16213e; border: 1px solid #4ecdc4; border-radius: 8px; padding: 12px; flex: 1;">
+              <div style="color: #4ecdc4; font-weight: bold; margin-bottom: 8px;">Web UI (React)</div>
+              <div style="color: #aaa; font-size: 11px;">• Add/remove tracked items</div>
+              <div style="color: #aaa; font-size: 11px;">• View prices & history</div>
+              <div style="color: #aaa; font-size: 11px;">• Manual check trigger</div>
+              <div style="color: #aaa; font-size: 11px;">• Item discovery (website)</div>
+            </div>
+
+            <!-- Background Checker -->
+            <div style="background: #16213e; border: 1px solid #f9a825; border-radius: 8px; padding: 12px; flex: 1;">
+              <div style="color: #f9a825; font-weight: bold; margin-bottom: 8px;">Background Checker</div>
+              <div style="color: #aaa; font-size: 11px;">• asyncio task (every 1hr)</div>
+              <div style="color: #aaa; font-size: 11px;">• For each tracked item:</div>
+              <div style="color: #aaa; font-size: 11px; padding-left: 8px;">→ fetch price</div>
+              <div style="color: #aaa; font-size: 11px; padding-left: 8px;">→ compare with last</div>
+              <div style="color: #aaa; font-size: 11px; padding-left: 8px;">→ notify if changed</div>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 16px; margin-top: 12px;">
+            <!-- Scrapers -->
+            <div style="background: #16213e; border: 1px solid #a78bfa; border-radius: 8px; padding: 12px; flex: 1;">
+              <div style="color: #a78bfa; font-weight: bold; margin-bottom: 8px;">Price Fetchers</div>
+              <div style="color: #aaa; font-size: 11px;">• WebsiteFetcher (Playwright)</div>
+              <div style="color: #aaa; font-size: 11px; padding-left: 8px;">login → search → click → extract</div>
+              <div style="color: #aaa; font-size: 11px;">• SheetFetcher (CSV/gviz)</div>
+              <div style="color: #aaa; font-size: 11px; padding-left: 8px;">fetch cell range → parse price</div>
+            </div>
+
+            <!-- Storage + Notification -->
+            <div style="background: #16213e; border: 1px solid #f472b6; border-radius: 8px; padding: 12px; flex: 1;">
+              <div style="color: #f472b6; font-weight: bold; margin-bottom: 8px;">Infrastructure</div>
+              <div style="color: #aaa; font-size: 11px;">• SQLite (items, prices, logs)</div>
+              <div style="color: #aaa; font-size: 11px;">• macOS Notifications</div>
+              <div style="color: #aaa; font-size: 11px; padding-left: 8px;">via osascript / pyobjc</div>
+              <div style="color: #aaa; font-size: 11px;">• File logging</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section" style="margin-top: 24px;">
+  <h3>Data Flow</h3>
+  <div style="font-family: monospace; font-size: 12px; color: #ccc; line-height: 2; padding: 16px; background: #16213e; border-radius: 8px;">
+    <div><span style="color: #4ecdc4;">User</span> → Web UI → <span style="color: #a78bfa;">POST /items</span> → SQLite (tracked_items table)</div>
+    <div><span style="color: #f9a825;">Scheduler</span> → for each item → <span style="color: #a78bfa;">Fetcher</span> → new_price</div>
+    <div>&nbsp;&nbsp;→ compare new_price vs last_price in <span style="color: #f472b6;">SQLite</span></div>
+    <div>&nbsp;&nbsp;→ if changed → <span style="color: #e94560;">macOS notification</span> + save to price_history</div>
+    <div>&nbsp;&nbsp;→ update last_price, last_checked_at</div>
+  </div>
+</div>

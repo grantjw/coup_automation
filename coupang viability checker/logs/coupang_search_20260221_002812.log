@@ -1,0 +1,5 @@
+2026-02-21 00:28:12,271 [INFO] coupang_search: Starting Coupang first-pass scraping for 1 keywords
+2026-02-21 00:28:12,653 [INFO] coupang_search: [1/1] Searching: '사과' (Naver rank #1)
+2026-02-21 00:28:29,000 [WARNING] coupang_search:   No product list found for '사과'
+2026-02-21 00:28:29,007 [WARNING] coupang_search:   No products found for '사과'
+2026-02-21 00:28:29,034 [INFO] coupang_search: First pass complete. Total products scraped: 0

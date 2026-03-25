@@ -1,0 +1,15 @@
+2026-02-21 02:13:30,963 [INFO] coupang_search: Starting Coupang first-pass scraping for 3 keywords with 3 parallel browser(s)
+2026-02-21 02:13:32,008 [ERROR] coupang_search: Worker 1 failed: [Errno 2] No such file or directory: '/Users/ab180/Library/Application Support/undetected_chromedriver/undetected/chromedriver-mac-x64/chromedriver' -> '/Users/ab180/Library/Application Support/undetected_chromedriver/undetected_chromedriver'
+2026-02-21 02:13:34,684 [INFO] coupang_search: [W2] Visiting Coupang homepage...
+2026-02-21 02:13:34,963 [INFO] coupang_search: [W3] Visiting Coupang homepage...
+2026-02-21 02:13:45,526 [INFO] coupang_search: [W2] Homepage loaded. Processing 1 keywords.
+2026-02-21 02:13:45,526 [INFO] coupang_search: [W2] [1/1] Searching: '사과' (Naver rank #2)
+2026-02-21 02:13:46,407 [INFO] coupang_search: [W3] Homepage loaded. Processing 1 keywords.
+2026-02-21 02:13:46,408 [INFO] coupang_search: [W3] [1/1] Searching: '귤10kg' (Naver rank #3)
+2026-02-21 02:13:53,642 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 02:13:54,616 [INFO] coupang_search: [W2]   Found 36 products for '사과'
+2026-02-21 02:13:54,766 [INFO] coupang_search: Worker 2 finished with 36 products
+2026-02-21 02:13:57,799 [DEBUG] coupang_search:   Found 36 product items on page
+2026-02-21 02:13:58,657 [INFO] coupang_search: [W3]   Found 36 products for '귤10kg'
+2026-02-21 02:13:58,816 [INFO] coupang_search: Worker 3 finished with 36 products
+2026-02-21 02:13:58,817 [INFO] coupang_search: First pass complete. Total products scraped: 72

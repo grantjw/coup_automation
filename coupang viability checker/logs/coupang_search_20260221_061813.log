@@ -1,0 +1,12 @@
+2026-02-21 06:18:13,566 [INFO] coupang_search: Resuming: 90 keywords already scraped, 160 remaining
+2026-02-21 06:18:13,566 [INFO] coupang_search: Starting Coupang first-pass scraping for 160 keywords with 1 parallel browser(s)
+2026-02-21 06:18:16,629 [INFO] coupang_search: [W1] Visiting Coupang homepage...
+2026-02-21 06:18:33,636 [INFO] coupang_search: [W1] Homepage loaded. Processing 160 keywords.
+2026-02-21 06:18:33,637 [INFO] coupang_search: [W1] [1/160] Searching: '한라봉선물세트' (Naver rank #91)
+2026-02-21 06:18:37,035 [WARNING] coupang_search: [W1]   Blocked for '한라봉선물세트' — skipping (no retries)
+2026-02-21 06:18:37,037 [WARNING] coupang_search: [W1]   No products found for '한라봉선물세트'
+2026-02-21 06:18:37,038 [INFO] coupang_search: [W1]   Block detected — quitting browser and cooling down 10 minutes (zero traffic)...
+2026-02-21 06:28:49,992 [INFO] coupang_search: [W1] [2/160] Searching: '불로초감귤' (Naver rank #92)
+2026-02-21 06:28:53,409 [WARNING] coupang_search: [W1]   Blocked for '불로초감귤' — skipping (no retries)
+2026-02-21 06:28:53,410 [WARNING] coupang_search: [W1]   No products found for '불로초감귤'
+2026-02-21 06:28:53,410 [INFO] coupang_search: [W1]   Block detected — quitting browser and cooling down 10 minutes (zero traffic)...
