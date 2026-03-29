@@ -12,8 +12,12 @@ from fastapi.staticfiles import StaticFiles
 
 from app.config import settings
 from app.checker import periodic_checker
+from app.compare_checker import compare_periodic_checker
 from app.migrate import init_db
 from app.api.routes import router
+from app.api.compare_routes import router as compare_router
+from app.api.sheet_routes import router as sheet_router
+from app.api.vendor_routes import router as vendor_router
 
 logging.basicConfig(
     level=getattr(logging, settings.log_level),
@@ -34,10 +38,16 @@ async def lifespan(app: FastAPI):
     await init_db()
     log.info("B2B Price Monitor started on port %d", settings.server_port)
     checker_task = asyncio.create_task(periodic_checker())
+    compare_task = asyncio.create_task(compare_periodic_checker())
     yield
     checker_task.cancel()
+    compare_task.cancel()
     try:
         await checker_task
+    except asyncio.CancelledError:
+        pass
+    try:
+        await compare_task
     except asyncio.CancelledError:
         pass
     log.info("B2B Price Monitor stopped")
@@ -54,6 +64,9 @@ app.add_middleware(
 )
 
 app.include_router(router)
+app.include_router(compare_router)
+app.include_router(sheet_router)
+app.include_router(vendor_router)
 
 # Serve frontend static files if built
 frontend_dist = Path(__file__).resolve().parent.parent.parent / "frontend" / "dist"
