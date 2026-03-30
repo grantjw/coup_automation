@@ -132,6 +132,8 @@ export interface CompareItem {
   is_active: boolean;
   last_price: string | null;
   last_checked_at: string | null;
+  alert_status?: string | null;
+  alert_detail?: string | null;
   created_at: string;
   url?: string;
   login_id?: string;
@@ -147,6 +149,8 @@ export interface PanelItem {
   item_name: string;
   vendor_name?: string | null;
   last_price: string | null;
+  alert_status?: string | null;
+  alert_detail?: string | null;
 }
 
 export interface ChartPanel {
@@ -270,4 +274,34 @@ export const vendorApi = {
   update: (id: number, data: Record<string, string>) =>
     request<VendorRecord>(`/vendors/${id}`, { method: 'PATCH', body: JSON.stringify(data) }),
   delete: (id: number) => request<{ ok: boolean }>(`/vendors/${id}`, { method: 'DELETE' }),
+};
+
+
+// --- Coupang API ---
+
+export interface CoupangProduct {
+  sellerProductId: number;
+  productName: string;
+  vendorItemId: string;
+  itemName: string;
+  salePrice: number;
+  originalPrice: number;
+}
+
+export interface CoupangCoupon {
+  couponId: number;
+  title: string;
+  discount: number;
+  discountType: 'PRICE' | 'RATE';
+  maxDiscount: number;
+  minPrice: number;
+  optionCount: number;
+  startDate: string | null;
+  endDate: string | null;
+}
+
+export const coupangApi = {
+  status: () => request<{ configured: boolean; vendorId: string | null }>('/coupang/status'),
+
+  getProducts: () => request<{ items: CoupangProduct[]; coupons: CoupangCoupon[] }>('/coupang/products'),
 };

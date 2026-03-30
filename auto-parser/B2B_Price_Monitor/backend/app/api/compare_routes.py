@@ -209,6 +209,8 @@ async def list_panels(db: AsyncSession = Depends(get_db)):
                 item_name=link.item.item_name,
                 vendor_name=link.item.vendor_name,
                 last_price=link.item.last_price,
+                alert_status=link.item.alert_status,
+                alert_detail=link.item.alert_detail,
             )
             for link in panel.item_links
             if link.item is not None

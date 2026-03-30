@@ -16,6 +16,8 @@ class CompareItem(Base):
     is_active = Column(Boolean, default=True, nullable=False)
     last_price = Column(Text, nullable=True)
     last_checked_at = Column(DateTime, nullable=True)
+    alert_status = Column(String(20), nullable=True)   # e.g. "item_missing"
+    alert_detail = Column(Text, nullable=True)
     created_at = Column(DateTime, default=lambda: datetime.now(timezone.utc), nullable=False)
 
     # Website fields

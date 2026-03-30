@@ -14,6 +14,8 @@ from sqlalchemy import select
 from app.config import settings
 from app.db import async_session
 from app.models import CompareCheckLog, CompareItem
+from app.notifier.macos import notify_item_missing as macos_notify_missing
+from app.notifier.email import notify_item_missing as email_notify_missing
 
 log = logging.getLogger(__name__)
 
@@ -41,7 +43,11 @@ async def compare_check_all_items() -> None:
                     item.item_name, attempt, MAX_RETRIES, e,
                 )
                 if attempt == MAX_RETRIES:
-                    await _log_check(item.id, status="error", error_message=str(e))
+                    error_msg = str(e)
+                    await _log_check(item.id, status="error", error_message=error_msg)
+
+                    if "not found" in error_msg.lower():
+                        await _set_item_missing(item, error_msg)
                 else:
                     await asyncio.sleep(5)
 
@@ -99,6 +105,8 @@ async def _check_item(item: CompareItem) -> None:
         db_item = await db.get(CompareItem, item.id)
         db_item.last_price = new_price
         db_item.last_checked_at = now
+        db_item.alert_status = None
+        db_item.alert_detail = None
         if item.sheet_fields and new_expected:
             import json as _json2
             db_item.sheet_expected_values = _json2.dumps(new_expected, ensure_ascii=False)
@@ -123,6 +131,31 @@ async def _log_check(item_id: int, *, status: str, error_message: str | None = N
             checked_at=datetime.now(timezone.utc),
         ))
         await db.commit()
+
+
+async def _set_item_missing(item: CompareItem, error_msg: str) -> None:
+    """Mark a compare item as missing and fire alerts."""
+    async with async_session() as db:
+        db_item = await db.get(CompareItem, item.id)
+        if not db_item:
+            return
+        db_item.alert_status = "item_missing"
+        db_item.alert_detail = error_msg
+        await db.commit()
+
+    log.warning("compare_checker: ITEM MISSING — '%s' (vendor: %s)", item.item_name, item.vendor_name or "unknown")
+
+    macos_notify_missing(
+        item_name=item.item_name,
+        vendor_name=item.vendor_name or "Unknown vendor",
+        last_price=item.last_price or "N/A",
+    )
+    email_notify_missing(
+        item_name=item.item_name,
+        vendor_name=item.vendor_name or "Unknown vendor",
+        last_price=item.last_price or "N/A",
+        detail=error_msg,
+    )
 
 
 async def compare_periodic_checker() -> None:

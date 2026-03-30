@@ -66,6 +66,8 @@ class CompareItemResponse(BaseModel):
     is_active: bool
     last_price: str | None
     last_checked_at: datetime | None
+    alert_status: str | None = None
+    alert_detail: str | None = None
     created_at: datetime
 
     url: str | None = None
@@ -103,6 +105,8 @@ class PanelItemResponse(BaseModel):
     item_name: str
     vendor_name: str | None = None
     last_price: str | None
+    alert_status: str | None = None
+    alert_detail: str | None = None
 
     model_config = {"from_attributes": True}
 

@@ -77,11 +77,29 @@ export default function PriceCompare() {
     return () => clearInterval(pollRef.current);
   }, [refresh]);
 
+  const missingItems = items.filter(i => i.alert_status === 'item_missing');
+
   return (
     <div>
       {error && (
         <div className="mb-4 p-3 bg-yellow-900/50 border border-yellow-700 rounded text-yellow-200 text-sm">
           {error}
+        </div>
+      )}
+
+      {/* Item-missing alert banner */}
+      {missingItems.length > 0 && (
+        <div className="mb-4 p-4 bg-red-900/40 border-2 border-red-500 rounded-lg animate-pulse">
+          <div className="flex items-center gap-2 mb-1">
+            <span className="text-red-400 font-bold text-sm">
+              ALERT: {missingItems.length} compare item(s) no longer available
+            </span>
+          </div>
+          <div className="text-red-300 text-xs space-y-0.5">
+            {missingItems.map(i => (
+              <div key={i.id}>{i.vendor_name ? `${i.vendor_name} — ` : ''}{i.item_name}</div>
+            ))}
+          </div>
         </div>
       )}
 
@@ -182,8 +200,14 @@ function ComparePriceTable({ items, onRefresh }: { items: CompareItem[]; onRefre
           <button onClick={() => setSelectedIds(new Set(sorted.map(i => i.id)))} className="px-3 py-1 text-xs rounded bg-gray-700 hover:bg-gray-600">Select All</button>
         </div>
       )}
-      {sorted.map((item, idx) => (
-        <div key={item.id} className={`bg-gray-800 rounded-lg border ${idx === 0 && item.last_price ? 'border-green-500/60' : 'border-gray-700'}`}>
+      {sorted.map((item, idx) => {
+        const isMissing = item.alert_status === 'item_missing';
+        return (
+        <div key={item.id} className={`bg-gray-800 rounded-lg border-2 ${
+          isMissing
+            ? 'border-red-500 shadow-[0_0_15px_rgba(239,68,68,0.3)] animate-pulse'
+            : idx === 0 && item.last_price ? 'border-green-500/60' : 'border-gray-700'
+        }`}>
           <div
             className="p-3 flex items-center justify-between cursor-pointer"
             onClick={() => setExpandedId(expandedId === item.id ? null : item.id)}
@@ -206,6 +230,11 @@ function ComparePriceTable({ items, onRefresh }: { items: CompareItem[]; onRefre
                   <span className="text-xs text-gray-500 bg-gray-700 px-1.5 py-0.5 rounded">
                     {item.source_type === 'website' ? 'Web' : 'Sheet'}
                   </span>
+                  {isMissing && (
+                    <span className="text-xs bg-red-600 text-white px-2 py-0.5 rounded font-bold">
+                      ITEM MISSING
+                    </span>
+                  )}
                 </div>
                 <div className="text-xs text-gray-500 mt-0.5">
                   Last check: {formatDate(item.last_checked_at)}
@@ -245,7 +274,8 @@ function ComparePriceTable({ items, onRefresh }: { items: CompareItem[]; onRefre
 
           {expandedId === item.id && <CompareItemDetail item={item} />}
         </div>
-      ))}
+        );
+      })}
     </div>
   );
 }
@@ -579,12 +609,16 @@ function ChartPanelCard({ panel, allItems, onRefresh }: { panel: ChartPanel; all
             })
             .map((item) => {
               const colorIdx = panel.items.findIndex(i => i.id === item.id);
+              const isMissing = item.alert_status === 'item_missing';
               return (
-                <div key={item.id} className="flex items-center gap-2 text-xs">
-                  <span className="w-2 h-2 rounded-full flex-shrink-0" style={{ backgroundColor: CHART_COLORS[colorIdx % CHART_COLORS.length] }} />
+                <div key={item.id} className={`flex items-center gap-2 text-xs ${isMissing ? 'bg-red-900/30 rounded px-1 py-0.5' : ''}`}>
+                  <span className="w-2 h-2 rounded-full flex-shrink-0" style={{ backgroundColor: isMissing ? '#ef4444' : CHART_COLORS[colorIdx % CHART_COLORS.length] }} />
                   <span className="text-gray-400 w-16 flex-shrink-0">{item.vendor_name || '—'}</span>
                   <span className="flex-1 truncate">{item.item_name}</span>
-                  <span className="font-mono text-green-400 flex-shrink-0">{item.last_price || '—'}</span>
+                  {isMissing && (
+                    <span className="text-xs bg-red-600 text-white px-1.5 py-0.5 rounded font-bold flex-shrink-0">MISSING</span>
+                  )}
+                  <span className={`font-mono flex-shrink-0 ${isMissing ? 'text-red-400 line-through' : 'text-green-400'}`}>{item.last_price || '—'}</span>
                   <button
                     onClick={() => handleRemoveItem(item.id)}
                     className="text-gray-500 hover:text-red-400 flex-shrink-0"

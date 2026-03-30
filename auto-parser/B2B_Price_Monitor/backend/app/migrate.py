@@ -19,6 +19,8 @@ _NEW_COLUMNS = [
     ("tracked_items", "sheet_expected_values", "TEXT"),
     ("compare_items", "sheet_fields", "TEXT"),
     ("compare_items", "sheet_expected_values", "TEXT"),
+    ("compare_items", "alert_status", "VARCHAR(20)"),
+    ("compare_items", "alert_detail", "TEXT"),
 ]
 
 
