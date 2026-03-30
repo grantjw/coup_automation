@@ -37,3 +37,12 @@ def notify_price_change(*, item_name: str, old_price: str, new_price: str) -> No
         subtitle=item_name,
         message=f"{old_price} → {new_price}",
     )
+
+
+def notify_item_missing(*, item_name: str, vendor_name: str, last_price: str) -> None:
+    """Send an urgent notification when an item disappears from vendor listing."""
+    send_notification(
+        title="ALERT: Item Disappeared!",
+        subtitle=f"{vendor_name} — {item_name}",
+        message=f"Last price: {last_price}. Vendor may delist or reprice!",
+    )
